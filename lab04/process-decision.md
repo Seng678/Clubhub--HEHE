@@ -1,21 +1,22 @@
+cat > lab04/process-decision.md << 'EOF'
 # PDR-001 · Development process for ITC Club Hub
 Status: Proposed
-Date: 2026-12-07        Deciders: <all members' names>
+Date: 2026-12-08        Deciders: Sinath Naihouy, Phousekang, Sovkenkimseng, Viseth Mony Setha
 
 ## Context
-1. The team has 5 members with about 6 hours each per week (source: lab01/team-charter.md).
+1. The team has 4 members with about 6 hours each per week (source: lab01/team-charter.md).
 2. The client is the instructor or TA, available about 30 minutes a week (source: case-study brief).
 3. Fixed milestones: checkpoint 1 in week 8 and submission and demo in week 14 (source: case-study brief).
 4. Requirements are only partly known: clubs announce events on social media and sign up on paper, and we have not yet interviewed the client (source: lab01/problem-statement.md).
 5. Nobody on the team has run sprints before; we have limited experience with C++20 and CMake (source: team charter and our own assessment).
 
 ## Options considered
-| Option                  | Weighted score (Task 2) | Pro | Con |
-|-------------------------|------------------------:|-----|-----|
-| A. Waterfall            | 2.55 | Simple, familiar, clear phases | Working software only at the end; a late change is costly |
-| B. Incremental delivery | 3.65 | Working increments early; fits a short client slot | Less structure for planning and reflection |
-| C. Scrum-style iterative| 3.85 | Review every sprint; changes handled in the backlog | Nobody has used it; ceremonies can cost time |
-| D. No defined process   | n/a  | No overhead | Unclear roles, late surprises, no proof of work for grading |
+| Option                   | Weighted score (Task 2) | Pro | Con |
+|--------------------------|------------------------:|-----|-----|
+| A. Waterfall             | 2.55 | Simple, familiar, clear phases | Working software only at the end; a late change is costly |
+| B. Incremental delivery  | 3.65 | Working increments early; fits a short client slot | Less structure for planning and reflection |
+| C. Scrum-style iterative | 3.85 | Review every sprint; changes handled in the backlog | Nobody has used it; ceremonies can cost time |
+| D. No defined process    | n/a  | No overhead | Unclear roles, late surprises, no proof of work for grading |
 
 ## Decision
 We will use a hybrid: Scrum-style two-week sprints, with requirements and models done up front in weeks 5 to 8, and a hardening week before submission. This is also the Task 2 winner (3.85). We add the up-front work because the schedule already requires it and the week 8 checkpoint reviews it.
@@ -60,4 +61,5 @@ flowchart TD
 ```
 
 ## Approvals
-- <member>, 2026-12-07: approved
+- Sinath Naihouy, 2026-12-08: approved
+EOF
