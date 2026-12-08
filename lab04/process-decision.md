@@ -1,4 +1,3 @@
-cat > lab04/process-decision.md << 'EOF'
 # PDR-001 · Development process for ITC Club Hub
 Status: Proposed
 Date: 2026-12-08        Deciders: Sinath Naihouy, Phousekang, Sovkenkimseng, Mony Viseth Setha
@@ -64,4 +63,4 @@ flowchart TD
 - Sinath Naihouy, 2026-12-08: approved
 - Sov Kenkimseng, 2026-12-08: approved
 - Phou Sekang, 2026-12-08: approved
-EOF
+
