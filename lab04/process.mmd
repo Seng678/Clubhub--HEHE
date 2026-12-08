@@ -1,0 +1,13 @@
+flowchart TD
+  A["Requirements, weeks 5-6 · Product Owner<br/>interview, SRS, product backlog"] --> B["Modelling, week 7 · Developers<br/>UML models"]
+  B --> C["Checkpoint 1, week 8 · whole team<br/>requirements and models reviewed"]
+  C --> D["Product backlog · Product Owner"]
+  D --> E["Sprint planning · whole team"]
+  E --> F["Develop and test · Developers"]
+  F --> G["Sprint review · client and Product Owner"]
+  G --> H["Retrospective · Scrum Master"]
+  H --> I{"Another sprint?"}
+  I -- "yes (Sprint 2)" --> E
+  I -- "no" --> J["Hardening, week 13 · whole team<br/>bug fixes only"]
+  J --> K["Submission and demo, week 14 · Product Owner"]
+  G -.->|"new or changed stories"| D
