@@ -22,15 +22,34 @@ add_executable(clubhub src/cli/main.cpp)
 target_link_libraries(clubhub PRIVATE clubhub_core)
 
 include(FetchContent)
+
+# Reuse 1: GoogleTest (BSD-3-Clause), unit-test framework (added in an earlier lab).
 FetchContent_Declare(googletest
-    URL https://github.com/google/googletest/archive/refs/tags/v1.15.2.zip)
+    URL https://github.com/google/googletest/archive/refs/tags/v1.15.2.zip
+    DOWNLOAD_EXTRACT_TIMESTAMP TRUE)
 set(gtest_force_shared_crt ON CACHE BOOL "" FORCE)
-FetchContent_MakeAvailable(googletest)
+
+# Reuse 2: rapidcsv (BSD-3-Clause), header-only CSV reader, pinned to a release tag.
+# TODO: check the newest release tag on the project page and pin it.
+FetchContent_Declare(rapidcsv
+    GIT_REPOSITORY https://github.com/d99kris/rapidcsv.git
+    GIT_TAG        v8.84
+    GIT_SHALLOW    TRUE)
+
+FetchContent_MakeAvailable(googletest rapidcsv)
 
 enable_testing()
+include(GoogleTest)
+
 add_executable(clubhub_tests
     tests/StudentPrivacyTest.cpp
-    tests/ConsoleOutputTest.cpp)
+    tests/ConsoleOutputTest.cpp
+    tests/cancellation_rule_test.cpp)   # Lab-04 challenge: UT-12 (REQ-12)
 target_link_libraries(clubhub_tests PRIVATE clubhub_core GTest::gtest_main)
-include(GoogleTest)
 gtest_discover_tests(clubhub_tests)
+
+# Smoke test: proves that the reused CSV library is fetched, built and linked
+add_executable(csv_smoke_test tests/csv_smoke_test.cpp)
+target_link_libraries(csv_smoke_test PRIVATE rapidcsv GTest::gtest_main)
+gtest_discover_tests(csv_smoke_test
+    WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR})
