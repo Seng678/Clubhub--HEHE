@@ -43,7 +43,8 @@ include(GoogleTest)
 
 add_executable(clubhub_tests
     tests/StudentPrivacyTest.cpp
-    tests/ConsoleOutputTest.cpp)
+    tests/ConsoleOutputTest.cpp
+    tests/cancellation_rule_test.cpp)   # Lab-04 challenge: UT-12 (REQ-12)
 target_link_libraries(clubhub_tests PRIVATE clubhub_core GTest::gtest_main)
 gtest_discover_tests(clubhub_tests)
 
