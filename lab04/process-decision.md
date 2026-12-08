@@ -1,5 +1,5 @@
 # PDR-001 · Development process for ITC Club Hub
-Status: Proposed
+Status: Accpeted
 Date: 2026-12-08        Deciders: Sinath Naihouy, Phousekang, Sovkenkimseng, Mony Viseth Setha
 
 ## Context
