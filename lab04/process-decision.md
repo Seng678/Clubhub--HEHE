@@ -1,7 +1,7 @@
 cat > lab04/process-decision.md << 'EOF'
 # PDR-001 · Development process for ITC Club Hub
 Status: Proposed
-Date: 2026-12-08        Deciders: Sinath Naihouy, Phousekang, Sovkenkimseng, Viseth Mony Setha
+Date: 2026-12-08        Deciders: Sinath Naihouy, Phousekang, Sovkenkimseng, Mony Viseth Setha
 
 ## Context
 1. The team has 4 members with about 6 hours each per week (source: lab01/team-charter.md).
