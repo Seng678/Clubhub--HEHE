@@ -12,13 +12,13 @@ Date: 2026-12-08        Deciders: Sinath Naihouy, Phousekang, Sovkenkimseng, Mon
 ## Options considered
 | Option                   | Weighted score (Task 2) | Pro | Con |
 |--------------------------|------------------------:|-----|-----|
-| A. Waterfall             | 2.55 | Simple, familiar, clear phases | Working software only at the end; a late change is costly |
+| A. Waterfall             | 2.75 | Simple, familiar, clear phases | Working software only at the end; a late change is costly |
 | B. Incremental delivery  | 3.65 | Working increments early; fits a short client slot | Less structure for planning and reflection |
-| C. Scrum-style iterative | 3.85 | Review every sprint; changes handled in the backlog | Nobody has used it; ceremonies can cost time |
+| C. Scrum-style iterative | 4.00 | Review every sprint; changes handled in the backlog | Nobody has used it; ceremonies can cost time |
 | D. No defined process    | n/a  | No overhead | Unclear roles, late surprises, no proof of work for grading |
 
 ## Decision
-We will use a hybrid: Scrum-style two-week sprints, with requirements and models done up front in weeks 5 to 8, and a hardening week before submission. This is also the Task 2 winner (3.85). We add the up-front work because the schedule already requires it and the week 8 checkpoint reviews it.
+We will use a hybrid: Scrum-style two-week sprints, with requirements and models done up front in weeks 5 to 8, and a hardening week before submission. This is also the Task 2 winner (4.00). We add the up-front work because the schedule already requires it and the week 8 checkpoint reviews it.
 
 | Element | Reference practice | Our tailoring | Reason |
 |---------|--------------------|---------------|--------|
