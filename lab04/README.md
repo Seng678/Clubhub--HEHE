@@ -11,14 +11,17 @@
 | reuse-inventory.md | 5 | Make-or-reuse table, licence check, build verification |
 | ../CMakeLists.txt | 5 | FetchContent: googletest v1.15.2, rapidcsv v8.84 |
 | ../tests/csv_smoke_test.cpp, ../tests/data/events.csv | 5 | Smoke test for the reused CSV library |
+| v-model-trace.md | Challenge | V-model trace of REQ-12 (24 h cancellation) on four levels, Gherkin acceptance test AT-12 |
+| cmmi-reflection.md | Challenge | Maturity level with evidence, Peer Reviews adopted from Sprint 1, metric and target |
+| ../include/clubhub/CancellationPolicy.hpp, ../tests/cancellation_rule_test.cpp | Challenge | `canCancel` rule and unit tests UT-12a–e (in `clubhub_tests`) |
 
 ## Inputs reused
 | Input | File | Version (commit) |
 |-------|------|------------------|
-| Team charter | lab01/team-charter.md | <hash> |
-| Problem statement | lab01/problem-statement.md | <hash> |
-| Application type | lab02/application-type.md | <hash> |
-| Repository licence | LICENSE | <hash> |
+| Team charter | lab01/team-charter.md | e35867b |
+| Problem statement | lab01/problem-statement.md | e4af6b4 |
+| Application type | lab02/adr-001-application-type.md | ce5cef6 |
+| Repository licence | LICENSE | b5d618f |
 
 ## Dependencies
 | Dependency | Version | Licence | Use |
@@ -30,3 +33,4 @@
 | Date | Change | By |
 |------------|--------|----|
 | 2026-12-08 | Lab-04: PDR-001 accepted, iteration plan, reuse inventory, FetchContent dependency rapidcsv, smoke test | Sinath Naihouy |
+| 2026-12-08 | Lab-04 challenge: V-model trace for REQ-12, CancellationPolicy with unit tests, CMMI reflection | Sov Kenkimseng |
