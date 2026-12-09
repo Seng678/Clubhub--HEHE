@@ -12,10 +12,9 @@ Interviewer: Sinath Naihouy · Notes: <name> · Time: <name>
 2. ...
 
 ## Needs (8 min)
-3. ## Needs (8 min)
-- Tell me about a time something went wrong at one of your events, from registration to the end of the night. What happened, and what did you do about it?
-- Imagine the hall Wi-Fi drops just as students start arriving at the door. Walk me through what you would need to keep check-in going.
-- What information do you collect about students today, and what do you actually use it for after the event?
+3. Tell me about a time something went wrong at one of your events, from registration to the end of the night. What happened, and what did you do about it?
+4. Imagine the hall Wi-Fi drops just as students start arriving at the door. Walk me through what you would need to keep check-in going.
+5. What information do you collect about students today, and what do you actually use it for after the event?
 
 ## Probing (3 min)
 - "You said *quick*: how many seconds is quick?"
