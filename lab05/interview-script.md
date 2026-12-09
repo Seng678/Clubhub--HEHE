@@ -2,7 +2,7 @@
 Version 0.3 · 2026-12-09 · Team HEHE
 
 Client role(s): club president, organiser
-Interviewer: Sinath Naihouy · Notes: <name> · Time: <name>
+Interviewer: Sinath Naihouy · Notes: <Mony Viseth Setha> · Time: <7:30-7:50>
 
 ## Goals
 1. Understand how events are announced, signed up for and attended today, and what goes wrong.
