@@ -1,7 +1,7 @@
 # Interview notes · ITC Club Hub
 
 Version 0.1 · 2026-12-15 · Team HEHE
-Client: <Sov Kenkimseng>, playing club president and organiser
+Client: Sinath Nita Didiya, playing club president and organiser
 Interviewer: Sinath Naihouy · Notes: Mony Viseth Setha · Time-keeper: Phou Sekang
 Questions also asked by: Phou Sekang, Sov Kenkimseng
 
@@ -57,38 +57,3 @@ Questions also asked by: Phou Sekang, Sov Kenkimseng
 ## Open questions
 1. Should organisers have read-only access only to attendance for their own event after check-in closes? → Answer: 2026-12-15, Yes, organisers only need their own event's attendance list.
 2. What is the exact cutoff time for cancelling a registration before an event starts? → Answer: 2026-12-15, Cancellations close 24 hours before the event start time.
-```[cite: 1, 2]
-
----
-
-### `lab05/raw-needs.csv`
-
-```csv
-id,stakeholder,need,source,type_guess,notes
-N-01,Student,"See upcoming events from all clubs in one place",Q2,F,
-N-02,Organiser,"Check in students in about 1 second per person during a rush of 100 students in 10 minutes",Q10,NF,adjective quantified in Q10
-N-03,Organiser,"Keep checking students in when the hall Wi-Fi drops and sync later",Q5,NF,
-N-04,Organiser,"Collect student phone numbers to reach no-shows",Q6,F,"conflicts with Lab-03 data inventory (phone optional)"
-N-05,Organiser,"Know how many registered students actually attended each event",Q1,F,
-N-06,Student,"Register for an event in under 60 seconds on a first visit without help",Q11,NF,quantified in Q11
-N-07,Student,"Receive a reminder before an event I registered for",Q7,F,
-N-08,Student,"Cancel a registration before the deadline if plans change",Q7,F,"relates to conflict C2"
-N-09,Organiser,"Get accurate headcount ahead of time to plan food, materials, and room setup",Q13,F,"relates to conflict C2"
-N-10,Organiser,"Enforce a hard seat capacity limit so rooms do not overflow",Q4,F,business rule in brief
-N-11,Organiser,"Prevent a student from registering twice for the same event",Q14,F,business rule in brief
-N-12,Student,"Block registration for events that are already in the past",Q14,F,business rule in brief
-N-13,Club President,"Publish events quickly once the club is approved without a week-long delay",Q12,F,"conflicts with administrator approval view (C3)"
-N-14,Administrator,"Approve or reject clubs and view a monthly activity report across clubs",Q12,F,"relates to conflict C3"
-N-15,Student,"Join a waiting list when an event reaches full capacity",Q9,F,Should feature in brief
-N-16,Organiser,"Restrict organisers so they only see attendance for their own events",Q6,NF,"aligns with Lab-03 data inventory"
-```[cite: 1, 2]
-
----
-
-### Commit Commands for Task 1
-Once you save both files (plus your `interview-script.md`) inside `clubhub/lab05/`, run:
-
-```bash
-git add lab05/interview-script.md lab05/interview-notes.md lab05/raw-needs.csv
-git commit -m "Lab-05 task 1: elicitation interview"
-git push -u origin lab-05

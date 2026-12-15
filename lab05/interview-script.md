@@ -31,7 +31,7 @@ Interviewer: Sinath Naihouy · Notes: Mony Viseth Setha · Time-keeper: Phou Sek
 8. Can you walk me through what happens at the door when students arrive?
 9. What do you do when more students want to come than the room can fit?
 10. Picture 100 students arriving within ten minutes. What would a smooth check-in look like for you and for them?
-11. Imagine a student who has never used this kind of app. What should they be able to do by themselves, and how fast?
+11. Imagine a student who has never used this kind of app. What would signing up look like for them the first time?
 12. How does your club get approved right now, and how do you get an event announced? What works well, and what slows you down?
 13. How many days before an event do you need to know the final number of people, and why? (for example, ordering food or printing badges)
 
@@ -50,4 +50,3 @@ Use whenever the client says a vague word; ask for a number and write it in the 
 
 - Summarise the top three needs back to the client: "So the main things I heard are... Is that right?"
 - Agree how to send follow-up questions (team chat or email).
-  
