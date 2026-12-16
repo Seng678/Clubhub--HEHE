@@ -3,46 +3,47 @@
 Version 0.5 · 2026-12-09 · Team HEHE
 
 Client role(s): club president, organiser
-Interviewer: Sinath Naihouy · Notes: Mony Viseth Setha · Time-keeper: Phou Sekang · Slot: 7:30-7:50
+Interviewer: Sinath Naihouy · Notes: Mony Viseth Setha · Time-keeper: Phou Sekang · Slot: about 20min
 
 ## Goals
 
-1. Understand how events are announced, signed up for and attended today, and what goes wrong.
-2. Understand check-in at the door: speed, devices and what happens when the network fails.
-3. Understand what student data clubs really collect and use, and how no-shows, full rooms and approvals affect them.
+1.	Understand how clubs get approved and how events get permission today, and where it slows down.
+2.	Understand what the teacher needs to see about club activity, and why.
+3.	Understand the teacher's concerns about student data, safety and responsibility at events.
 
 ## Opening (2 min)
 
 - Thank the client, explain the purpose, ask permission to take notes.
-- Say it casually: "Thanks for your time. We're building an app to help clubs run events, and we just want to hear how things work for you today. Is it okay if we take notes?"
+- Say it casually: "Thanks for your time. We're building an app to help students clubs run events, and we would like to hear how things work for you today. Is it okay if we take notes?"
 
 ## Context (5 min)
 
-1. Can you tell me about the last event your club organised? Like, from when you first had the idea until the day after.
-2. What do you use right now to run your events, like Telegram, Facebook, Google Forms or spreadsheets? What do you like about them?
-3. How do people, like members and new students, usually find out about your club?
+1.	What is your role with the student clubs?
+2.	Tell me about the last time a club asked you for something, such as approval or permission for an event. What happened from the request until the answer?
+3.	How do you find out what clubs are doing today?
 
-## Needs (8 min)
+## Needs (10 min)
 
-4. Can you tell me about a time something went wrong at one of your events, from sign-up all the way to the end of the night? What happened, and what did you do about it?
-5. Let's say the hall Wi-Fi suddenly stops working just as students start arriving. What would you need so check-in can keep going?
-6. What do you ask students for when they sign up, and what do you actually do with that information after the event?
-7. Think about the last time someone pulled out or didn't turn up. What did that cost you, and how did you try to reach them?
-8. Can you walk me through what happens at the door when students arrive?
-9. What do you do when more students want to come than the room can fit?
-10. Picture 100 students arriving within ten minutes. What would a smooth check-in look like for you and for them?
-11. Imagine a student who has never used this kind of app. What would signing up look like for them the first time?
-12. How does your club get approved right now, and how do you get an event announced? What works well, and what slows you down?
-13. How many days before an event do you need to know the final number of people, and why? (for example, ordering food or printing badges)
+4.	How does a new club get approved today? Walk me through each step.
+5.	What do you check before you approve or reject a club? Can you give me an example of one you rejected or delayed?
+6.	Once a club is approved, how does it get an event announced or approved? Who decides, and how long does it take?
+7.	Tell me about a time an event caused a problem for you or the school. What happened and what did you do?
+8.	What information do you need about an event before it happens? (After the answer: "And after it happens?")
+9.	How do you review club activity today, and who do you report to?
+10.	When you think about a monthly report on club activity, what would you want to see in it, and what decision would you make from it?
+11.	What do you expect clubs to do with students' personal information? Is there a rule or policy about it?
+12.	What do you need to know about the room or seats before an event, and who is responsible when a room is overcrowded?
+13.	If a club posted an event without your review, what would worry you most?
 
-## Probing (3 min)
+## Probing (2 min)
 
 Use whenever the client says a vague word; ask for a number and write it in the notes.
 
-- "You said *quick*. How many seconds is quick for you?"
-- "You said *many*. How many is that, for a normal event and for your biggest one?"
-- "You said *soon*. How many hours or days before the event?"
-- "Can you give me an example from a real event?"
+•	"You said slow. How many days is that, and where does it wait?"
+•	"You said active. How many events per month is active?"
+•	"You said soon / quickly. How many hours or days?"
+•	"You said often. How many times last semester?"
+•	"Can you give me an example from a real club or event?"
 
 ## Wrap-up (2 min)
 
