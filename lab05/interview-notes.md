@@ -1,9 +1,8 @@
 # Interview notes · ITC Club Hub
 
 Version 0.1 · 2026-12-15 · Team HEHE
-Client: Sinath Nita Didiya, playing club president and organiser
+Client: Teacher, playing club president and organiser
 Interviewer: Sinath Naihouy · Notes: Mony Viseth Setha · Time-keeper: Phou Sekang
-Questions also asked by: Phou Sekang, Sov Kenkimseng
 
 ## Q1 · Last event
 "Last month we ran a workshop in a seminar room. We posted on Facebook and Telegram and collected sign-ups with a Google Form, then copied the list into a sheet. On the day, about thirty registered people didn't show up, while ten walk-ins arrived at the door."
