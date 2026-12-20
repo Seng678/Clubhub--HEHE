@@ -45,6 +45,7 @@ Version 0.2 · 2026-12-15 · Team HEHE
 | FR-19 | The system shall let an administrator hide a published event. | UR-06 | - |
 | FR-20 | The system shall show an organiser the phone number of a registered student only if the student gave a separate consent to be called about that event. | UR-14 | - |
 | FR-21 | The system shall let an organiser record a check-in without a network connection and send it when the connection returns. | UR-11 | - |
+| FR-22 | The system shall reject a second check-in of a student who is already CheckedIn for the event. | UR-08 | - |
 | NFR-01 | 99.5 % of registration requests succeed in the first 10 minutes after registration opens (Friday 18:00, about 1,500 requests); unplanned downtime is at most 3.6 hours per month. | UR-12 | Reliability |
 | NFR-02 | The check-in tick is shown within 1 second for 95 % of scans at up to 200 arrivals in 10 minutes on weak Wi-Fi (the client expects 100; we design for 200 as a safety margin). | UR-11 | Performance efficiency |
 | NFR-03 | 90 % of 10 test users find an event and register in at most 4 taps and 60 seconds, without help, on mobile data. | UR-12 | Interaction capability |

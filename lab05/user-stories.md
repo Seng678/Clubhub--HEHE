@@ -1,5 +1,5 @@
 # User stories · ITC Club Hub
-Version 0.1 · 2026-12-20 · Team HEHE
+Version 0.2 · 2026-12-20 · Team HEHE
 
 Stories are ordered as a user meets them. FR ids refer to `requirements.md` v0.2. Priority and Size are filled in task 5.
 Domain words: Club, Event, Student, Registration, ClubStatus, RegistrationStatus.
@@ -170,7 +170,7 @@ Scenario: Last place is taken
 Scenario: Registration for a full event
   Given the event "Hackathon" has capacity 50 and 50 Registered or CheckedIn registrations
   When I register for "Hackathon"
-  Then my Registration is not Registered
+  Then the registration is rejected with "Event is full"
   And the number of Registered and CheckedIn registrations stays 50
 ```
 
@@ -267,7 +267,7 @@ Scenario: Phone number is optional
 ### US-13 · Check in a student at the door
 **As an** organiser **I want** to check in a registered student by student ID
 **so that** I know who really came and the queue stays short.
-Priority: TBD · Source: FR-13, FR-14 · Size: TBD
+Priority: TBD · Source: FR-13, FR-14, FR-22 · Size: TBD
 
 ```gherkin
 Scenario: Registered student
@@ -330,7 +330,7 @@ Scenario: Event of another organiser
 ### US-16 · Reach students who consented to a call
 **As an** organiser **I want** to see the phone number of consenting students who did not show up
 **so that** I can call them and free the place or learn why.
-Priority: TBD · Source: FR-20, UR-14 · Size: TBD
+Priority: TBD · Source: FR-20 · Size: TBD
 
 ```gherkin
 Scenario: Consenting no-show
