@@ -1,68 +1,89 @@
 # Requirements (classified) · ITC Club Hub
-Version 0.2 · 2026-12-15 · Team HEHE
+
+Version 0.3 · 2026-12-16 · Team HEHE
+
+Sources: needs N-01 to N-25 (teacher interview, `raw-needs.csv`), `Brief` (case-study brief), `Lab-02 S1` to `Lab-02 S6` (quality attribute scenarios), `Lab-03` (data inventory).
 
 ## User requirements
+
 | UR | Statement | Needs | Type |
 |----|-----------|-------|------|
-| UR-01 | A student can see the upcoming events of all approved clubs. | N-01 | F |
-| UR-02 | A student can register for an event. | Brief | F |
-| UR-03 | A student cannot register twice, for a full event or for a past event. | N-10, N-11, N-12 | F |
-| UR-04 | A student can cancel a registration before the deadline. | N-08 | F |
-| UR-05 | A student receives a reminder before an event. | N-07 | F |
-| UR-06 | A club leader can register a club and publish events once it is approved, without long delay. | N-13 | F |
-| UR-07 | An administrator can approve or reject clubs. | N-14 | F |
-| UR-08 | An organiser can check registered students in at the door. | Brief | F |
-| UR-09 | An organiser can see how many registered students actually attended. | N-05 | F |
-| UR-10 | An administrator can see a monthly activity report across clubs. | N-14 | F |
-| UR-11 | Check-in is fast and keeps working when the hall Wi-Fi drops. | N-02, N-03 | NF |
-| UR-12 | A first-time student can register in under 60 seconds without help. | N-06 | NF |
-| UR-13 | Student data is protected and organisers only see attendance of their own events. | N-16 | NF |
-| UR-14 | An organiser can reach students who do not turn up. | N-04 | F |
-| UR-15 | An organiser can see the number of registrations ahead of the event. | N-09 | F |
-| UR-16 | A student can join a waiting list when an event is full. | N-15 | F |
+| UR-01 | A club leader can request an event by stating its goal, duration and maximum number of participants. | N-01 | F |
+| UR-02 | An administrator decides on each event request, and an event is public for registration only after approval. | N-02, N-22 | F |
+| UR-03 | A student can see approved events and register for them. | N-03 | F |
+| UR-04 | A student cannot register twice, for a full event or for a past event. | Brief | F |
+| UR-05 | A student can cancel a registration until 24 hours before the start. | Brief | F |
+| UR-06 | A student receives a reminder before an event. | Brief | F |
+| UR-07 | An administrator can see the list of clubs and each club's weekly activity report. | N-04, N-14 | F |
+| UR-08 | An administrator can screen and approve or reject a new club. | N-05, N-06, N-07, N-08 | F |
+| UR-09 | An administrator can see whether an event can run and can avoid room and time conflicts. | N-09, N-10, N-11, N-12 | F |
+| UR-10 | An organiser declares the slides, the tools and a facilitator before an event. | N-13 | F |
+| UR-11 | An organiser can check in registered students and see who attended. | Brief | F |
+| UR-12 | An administrator receives the participant list after each event and a monthly activity report per club. | N-15, N-16, N-17 | F |
+| UR-13 | An organiser can contact students who joined an event. | N-18 | F |
+| UR-14 | An organiser can register guests at the event while seats are available and stop extra guests when it is overcrowded. | N-20, N-21 | F |
+| UR-15 | Personal data is protected and minimal, kept one year after the event, not shared, and e-mail about future events is sent only with consent. | N-19, N-23, N-24, N-25 | NF |
+| UR-16 | Check-in confirms a scan within 1 second and keeps working when the hall Wi-Fi drops. | Lab-02 S2 | NF |
+| UR-17 | A first-time student can register in under 60 seconds without help. | Lab-02 S3 | NF |
+| UR-18 | A student can join a waiting list when an event is full (Should). | Brief | F |
 
 ## System requirements
-| Id | Requirement | Refines | Category |
-|----|-------------|---------|----------|
-| FR-01 | The system shall list all upcoming events of approved clubs. | UR-01 | - |
-| FR-02 | The system shall register a student for an event and set the Registration to Registered. | UR-02 | - |
-| FR-03 | The system shall not allow the number of Registered and CheckedIn registrations of an event to exceed its capacity. | UR-03 | - |
-| FR-04 | The system shall reject a second registration of the same student for the same event. | UR-03 | - |
-| FR-05 | The system shall reject a registration for an event whose start time is in the past. | UR-03 | - |
-| FR-06 | The system shall reject a cancellation made after the event's cancellation deadline (default: 24 hours before the start). | UR-04 | - |
-| FR-07 | On a valid cancellation the system shall set the Registration to Cancelled and free one place. | UR-04 | - |
-| FR-08 | The system shall allow only clubs with status Approved to publish events. | UR-06 | - |
-| FR-09 | The system shall create a registered club with status Pending. | UR-06 | - |
-| FR-10 | The system shall allow an administrator to set a Pending club to Approved or Rejected. | UR-07 | - |
-| FR-11 | The system shall let a club leader publish an event with title, start date and time, location, capacity and description. | UR-06 | - |
-| FR-12 | The system shall send a reminder to each registered student <time agreed with the client> before the event starts. | UR-05 | - |
-| FR-13 | The system shall set a Registration to CheckedIn when an organiser checks in a registered student. | UR-08 | - |
-| FR-14 | The system shall reject a check-in for a student who is not registered for the event. | UR-08 | - |
-| FR-15 | The system shall show an organiser the number of registered and checked-in students of an event at any time before and after the start. | UR-09, UR-15 | - |
-| FR-16 | The system shall produce a monthly report with the number of events and attendees per club. | UR-10 | - |
-| FR-17 | When an event is full, the system shall set new registrations to Waitlisted (Should). | UR-16 | - |
-| FR-18 | The system shall let an organiser set the cancellation deadline of an event between 24 and 72 hours before the start. | UR-04 | - |
-| FR-19 | The system shall let an administrator hide a published event. | UR-06 | - |
-| FR-20 | The system shall show an organiser the phone number of a registered student only if the student gave a separate consent to be called about that event. | UR-14 | - |
-| FR-21 | The system shall let an organiser record a check-in without a network connection and send it when the connection returns. | UR-11 | - |
-| FR-22 | The system shall reject a second check-in of a student who is already CheckedIn for the event. | UR-08 | - |
-| NFR-01 | 99.5 % of registration requests succeed in the first 10 minutes after registration opens (Friday 18:00, about 1,500 requests); unplanned downtime is at most 3.6 hours per month. | UR-12 | Reliability |
-| NFR-02 | The check-in tick is shown within 1 second for 95 % of scans at up to 200 arrivals in 10 minutes on weak Wi-Fi (the client expects 100; we design for 200 as a safety margin). | UR-11 | Performance efficiency |
-| NFR-03 | 90 % of 10 test users find an event and register in at most 4 taps and 60 seconds, without help, on mobile data. | UR-12 | Interaction capability |
-| NFR-04 | 100 % of 20 requests by a student for another club's attendance list are rejected, return 0 personal records and are logged within 1 minute. | UR-13 | Security |
-| NFR-05 | Adding the waiting list takes at most 2 person-days, changes at most 4 files under include/ and src/, and all existing tests still pass. | UR-16 | Maintainability |
-| NFR-06 | 100 % of 12 test cases pass on 3 devices (Android Chrome, iPhone Safari, desktop Chrome). | UR-12 | Flexibility |
-| NFR-07 | The system shall store the student ID, show it masked in logs and keep it for the active membership plus one semester; visible to club officers. | UR-13 | Security |
-| NFR-08 | The system shall store the full name and the university email for the same period; visible to club officers. | UR-13 | Security |
-| NFR-09 | The system shall send reminder e-mails only if the student has opted in; the opt-in is off by default and kept until withdrawn or until membership ends. | UR-13 | Security |
-| NFR-10 | The system shall store the phone number only after explicit SMS consent, erase it immediately when consent is withdrawn, and let only the SMS service and, with separate consent (FR-20), the event's organiser read it. | UR-13 | Security |
-| NFR-11 | The system shall not collect national ID, home address or GPA. | UR-13 | Security |
-| NFR-12 | The system shall send check-ins recorded offline within <time agreed with the client> after the connection returns, with 0 check-ins lost. | UR-11 | Reliability |
-| NFR-13 | 100 % of requests by an organiser for the attendance list of an event they do not organise are rejected. | UR-13 | Security |
 
-Sources of the quality and privacy requirements: NFR-01 to NFR-06 come from Lab-02 QAS-01 to QAS-06; NFR-07 to NFR-11 come from the Lab-03 data inventory (id, name, email, remindByEmail, phone, not collected).
+| Id | Requirement | Refines | Category | Source |
+|----|-------------|---------|----------|--------|
+| FR-01 | The system shall list all upcoming events that an administrator has approved. | UR-03 | - | N-03 |
+| FR-02 | The system shall register a student for an event and set the Registration to Registered. | UR-03 | - | Brief |
+| FR-03 | The system shall not allow the number of Registered and CheckedIn registrations of an event to exceed its capacity. | UR-04 | - | Brief |
+| FR-04 | The system shall reject a second registration of the same student for the same event. | UR-04 | - | Brief |
+| FR-05 | The system shall reject a registration for an event whose start time is in the past. | UR-04 | - | Brief |
+| FR-06 | The system shall reject a cancellation made less than 24 hours before the event start. | UR-05 | - | Brief |
+| FR-07 | On a valid cancellation the system shall set the Registration to Cancelled and free one place. | UR-05 | - | Brief |
+| FR-08 | The system shall allow only clubs with status Approved to request events. | UR-01 | - | Brief |
+| FR-09 | The system shall create a registered club with status Pending and require a list of its members. | UR-08 | - | N-05, N-06 |
+| FR-10 | The system shall allow an administrator to set a Pending club to Approved or Rejected and record a reason for a rejection. | UR-08 | - | N-05, N-08 |
+| FR-11 | The system shall require a goal, a duration, a maximum number of participants, a title, a start date and time, a location and a description for an event request. | UR-01 | - | N-01 |
+| FR-12 | The system shall send a reminder to each registered student 24 hours before the event starts (value to be confirmed with the client, open question 9). | UR-06 | - | Brief |
+| FR-13 | The system shall set a Registration to CheckedIn when an organiser checks in a registered student. | UR-11 | - | Brief |
+| FR-14 | The system shall reject a check-in for a student who is not registered for the event. | UR-11 | - | Brief |
+| FR-15 | The system shall show an organiser the number of registered and checked-in students of an event at any time before and after the start. | UR-11 | - | Brief, N-15 |
+| FR-16 | The system shall produce a monthly report with the number of events and participants per club and flag clubs with no event in the month. | UR-12 | - | N-17 |
+| FR-17 | When an event is full, the system shall set new registrations to Waitlisted (Should). | UR-18 | - | Brief |
+| FR-18 | Withdrawn: the organiser does not set a cancellation deadline; a fixed 24-hour cutoff applies to every event (conflict C2). | - | - | - |
+| FR-19 | Withdrawn: the client wants every event screened before it goes live (conflict C3). | - | - | - |
+| FR-20 | The system shall store a guest's phone number only if the guest provides it, and use it only to contact the guest about an event. | UR-15 | - | N-23 |
+| FR-21 | The system shall let an organiser record a check-in without a network connection and send it when the connection returns. | UR-16 | - | Lab-02 S2 |
+| FR-22 | The system shall make an event visible to students only after an administrator has approved it. | UR-02 | - | N-02, N-22 |
+| FR-23 | The system shall reject a club registration that lists fewer than three members. | UR-08 | - | N-06 |
+| FR-24 | The system shall warn an administrator when two events use the same room at overlapping times. | UR-09 | - | N-10 |
+| FR-25 | The system shall show an administrator the events with fewer than two registrations before their start. | UR-09 | - | N-09, N-12 |
+| FR-26 | The system shall let an organiser declare the slide presentation, the tools and a facilitator before an event. | UR-10 | - | N-13 |
+| FR-27 | The system shall give an administrator the participant list of each event after it ends. | UR-12 | - | N-15, N-16 |
+| FR-28 | The system shall list all clubs with their status and their latest weekly activity report. | UR-07 | - | N-04 |
+| FR-29 | The system shall let a club leader submit a weekly activity report. | UR-07 | - | N-14 |
+| FR-30 | The system shall let an organiser register a guest at the event only while the number of registrations is below the capacity. | UR-14 | - | N-20, N-21 |
+| FR-31 | The system shall show an organiser the e-mail address of the students who joined the event. | UR-13 | - | N-18 |
+| FR-32 | The system shall delete the personal data of an event's participants one year after the event. | UR-15 | - | N-19 |
+| FR-33 | The system shall show an administrator the existing club activities when a new club is reviewed. | UR-08 | - | N-07 |
+| FR-34 | The system shall show a club leader the status of an event request (Submitted, Approved or Rejected). | UR-02 | - | N-02, conflict C3 |
+| NFR-01 | 99.5 % of registration requests succeed in the first 10 minutes after registration opens (Friday 18:00, about 1,500 requests); unplanned downtime is at most 3.6 hours per month. | UR-03 | Reliability | Lab-02 S1 |
+| NFR-02 | The check-in tick is shown within 1 second for 95 % of scans at up to 200 arrivals in 10 minutes on weak Wi-Fi. | UR-16 | Performance efficiency | Lab-02 S2 |
+| NFR-03 | 90 % of 10 test users find an event and register in at most 4 taps and 60 seconds, without help, on mobile data. | UR-17 | Interaction capability | Lab-02 S3 |
+| NFR-04 | 100 % of 20 requests by a student for another club's attendance list are rejected, return 0 personal records and are logged within 1 minute. | UR-15 | Security | Lab-02 S4 |
+| NFR-05 | Adding the waiting list takes at most 2 person-days, changes at most 4 files under include/ and src/, and all existing tests still pass. | UR-18 | Maintainability | Lab-02 S5 |
+| NFR-06 | 100 % of 12 test cases pass on 3 devices (Android Chrome, iPhone Safari, desktop Chrome). | UR-17 | Flexibility | Lab-02 S6 |
+| NFR-07 | The system shall store only the student ID for students, show it masked in logs, and keep it for one year after the event. | UR-15 | Security | N-23, Lab-03 id |
+| NFR-08 | The system shall store name, e-mail and optional phone for guests and keep them for one year after the event. | UR-15 | Security | N-23, N-19 |
+| NFR-09 | The system shall send e-mails about future events only to people who gave consent; consent is off by default. | UR-15 | Security | N-24, Lab-03 remindByEmail |
+| NFR-10 | The system shall not share personal data with third parties. | UR-15 | Security | N-25 |
+| NFR-11 | The system shall not collect national ID, home address or GPA. | UR-15 | Security | Lab-03 not collected |
+| NFR-12 | The system shall send check-ins recorded offline within 60 seconds after the connection returns, with 0 check-ins lost (value to be confirmed with the client, open question 6). | UR-16 | Reliability | Lab-02 S2 |
+| NFR-13 | 100 % of requests by an organiser for the attendance list of an event they do not organise are rejected. | UR-15 | Security | Lab-03 visibility |
 
 ## Rejected or deferred needs
+
 | Need | Reason |
 |------|--------|
-| Payments, chat, room booking | Not requested by the client; out of scope for release 1 |
+| Payments, chat | Not requested by the client; out of scope for release 1 |
+| Room booking and automatic room assignment | Not requested; the system only warns about room and time conflicts (FR-24) |
+| Maximum event duration (part of N-09) | Deferred: the client gave no number; open question 1 |
+| How long the head of department takes to decide (Q6) | Deferred: not answered; open question 2 |

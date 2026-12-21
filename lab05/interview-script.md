@@ -1,9 +1,9 @@
 # Interview script · ITC Club Hub
 
-Version 0.5 · 2026-12-09 · Team HEHE
+Version 1.0 · 2026-12-16 · Team HEHE
 
-Client role(s): club president, organiser
-Interviewer: Sinath Naihouy · Notes: Mony Viseth Setha · Time-keeper: Phou Sekang · Slot: about 20min
+Client role(s): administrator/organiser
+Interviewer: Sinath Naihouy · Notes: Mony Viseth Setha · Time-keeper: Sov Kenkimseng · Slot: about 20 min
 
 ## Goals
 

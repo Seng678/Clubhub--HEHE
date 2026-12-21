@@ -1,17 +1,26 @@
 id,stakeholder,need,source,type_guess,notes
-N-01,Student,"See upcoming events from all clubs in one place",Q2,F,
-N-02,Organiser,"Check in students in about 1 second per person during a rush of 100 students in 10 minutes",Q10,NF,adjective quantified in Q10
-N-03,Organiser,"Keep checking students in when the hall Wi-Fi drops and sync later",Q5,NF,
-N-04,Organiser,"Collect student phone numbers to reach no-shows",Q6,F,"conflicts with Lab-03 data inventory (phone optional)"
-N-05,Organiser,"Know how many registered students actually attended each event",Q1,F,
-N-06,Student,"Register for an event in under 60 seconds on a first visit without help",Q11,NF,quantified in Q11
-N-07,Student,"Receive a reminder before an event I registered for",Q7,F,
-N-08,Student,"Cancel a registration before the deadline if plans change",Q7; Q14,F,"relates to conflict C2"
-N-09,Organiser,"Get accurate headcount ahead of time to plan food, materials, and room setup",Q13,F,"relates to conflict C2"
-N-10,Organiser,"Enforce a hard seat capacity limit so rooms do not overflow",Q4,F,business rule in brief
-N-11,Organiser,"Prevent a student from registering twice for the same event",Q14,F,business rule in brief
-N-12,Student,"Block registration for events that are already in the past",Q14; Brief,F,business rule in brief
-N-13,Club President,"Publish events quickly once the club is approved without a week-long delay",Q12,F,"conflicts with administrator approval view (C3)"
-N-14,Administrator,"Approve or reject clubs and view a monthly activity report across clubs",Q12,F,"relates to conflict C3"
-N-15,Student,"Join a waiting list when an event reaches full capacity",Q9,F,Should feature in brief
-N-16,Organiser,"Restrict organisers so they only see attendance for their own events",Q6,NF,"aligns with Lab-03 data inventory"
+N-01,Club leader,"Request an event by stating its goal, how long it takes and the maximum number of participants",Q2,F,
+N-02,Administrator,"The head of department decides whether an event request is approved and published","Q2; Q6",F,conflict C3 (club leaders want same-day publishing)
+N-03,Student,"After an event is approved it is public and open for students to register",Q2,F,
+N-04,Administrator,"See a list of clubs and each club's report on its activities",Q3,F,
+N-05,Administrator,"Screen a new club: useful enough, committed members, benefit to members, nothing against the rules or the law",Q4,F,
+N-06,Administrator,"A club needs at least three members to be approved",Q5,F,"heard as 'big three member'; a club with two members was rejected; check the audio"
+N-07,Administrator,"Reject a club whose activity overlaps with another club",Q5,F,
+N-08,Administrator,"Reject a club whose activity is not legal","Q4; Q5",F,
+N-09,Administrator,"An event must not take too long and needs at least two participants",Q6,F,duration not quantified: open question 1
+N-10,Administrator,"Prevent room and time conflicts by listing all events in order",Q7,F,
+N-11,Administrator,"Fit the room to the number of participants, for example 30 students need a bigger room",Q7,F,
+N-12,Administrator,"Know the number of participants before an event; with zero or one participant the event cannot run",Q8,F,
+N-13,Organiser,"Declare before the event the slide presentation, the tools and a facilitator",Q8,F,
+N-14,Administrator,"Receive a weekly report from each club",Q9,F,
+N-15,Administrator,"Receive the list of participants after each event to judge whether the event was useful",Q9,F,
+N-16,Administrator,"Use the number of participants to plan more seats or a repeat event when more people join than there are seats",Q9,F,
+N-17,Administrator,"See club activity per month to spot clubs with no activity or the same activity every month",Q10,F,relates to the monthly report; open question 4
+N-18,Organiser,"Contact students who joined an event to invite them to the club or to return a forgotten item",Q11,F,relates to conflict C1
+N-19,Administrator,"Remove personal data about one year after the event","Q11; Q14",NF,"Q11 first says data is not kept, then 'around one year'"
+N-20,Organiser,"Register guests manually at the event while seats are available",Q12,F,not in the case-study brief
+N-21,Organiser,"When a room is overcrowded, stop extra guests from entering and announce a repeat event",Q12,F,
+N-22,Administrator,"Screen every event before it goes live, because a bad event harms the department's image and the club",Q13,F,conflict C3: the client wants review before publishing
+N-23,Administrator,"Keep only the ID for students; for guests keep name, email and optionally phone",Q14,NF,relates to conflict C1 and the Lab-03 data inventory
+N-24,Student,"Receive e-mail about the next event only if the person allows it",Q14,F,
+N-25,Administrator,"Do not share personal data with third parties",Q14,NF,
