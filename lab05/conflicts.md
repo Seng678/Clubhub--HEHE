@@ -2,7 +2,7 @@
 
 Version 0.3 · 2026-12-16 · Team HEHE
 
-Client: TAL Tongsreng (teacher interview, 2026-12-16). The positions of the student representative, the club president and the club leaders are given by the lab; the client's own answers are quoted from `interview-notes.md`.
+Client: the teacher (interview of 2026-12-16). The positions of the student representative, the club president and the club leaders are given by the lab; the client's own answers are quoted from `interview-notes.md`.
 
 ## C1 · Phone number: mandatory or optional
 - Positions (N-18, N-23, Q11, Q14 and the Lab-03 data inventory): Organiser "make the phone number mandatory, we must be able to call no-shows" / Student representative "the phone number stays optional; collect only what is needed"
@@ -11,7 +11,7 @@ Client: TAL Tongsreng (teacher interview, 2026-12-16). The positions of the stud
 - Decision: (b). The phone stays optional. It is stored only if the guest provides it and used only to contact that person about an event.
 - Rationale: it matches the client's own answer (Q14) and still lets the organiser reach people, without collecting data from those who do not want to give it.
 - Requirements created or changed: FR-20, FR-31, NFR-08
-- Agreed by: TAL Tongsreng, 2026-12-16 (his answers Q11 and Q14); formal agreement: <date of the presentation>
+- Agreed by: the teacher, 2026-12-16 (answers Q11 and Q14); formal agreement: <date of the presentation>
 
 ## C2 · Cancellation deadline
 - Positions (Brief, Q8, Q12): Club president "let students cancel until the event starts" / Organiser "close cancellation 48 hours before; we order food and print badges two days ahead"
@@ -29,4 +29,4 @@ Client: TAL Tongsreng (teacher interview, 2026-12-16). The positions of the stud
 - Decision: (a). Every event is approved by the head of department before students can see it.
 - Rationale: the client said the head of department decides whether an event is published (Q6) and worries that an unreviewed event "will affect the image of the department" and the club, "so we need to screen it before" (Q13). To protect the club leaders' interest in speed, the leader sees the status of the request (FR-34), and open questions 2 and 3 ask how long approval takes.
 - Requirements created or changed: FR-22, FR-11, FR-34 (new); FR-19 withdrawn
-- Agreed by: TAL Tongsreng, 2026-12-16 (his answers Q6 and Q13); formal agreement: <date of the presentation>
+- Agreed by: the teacher, 2026-12-16 (answers Q6 and Q13); formal agreement: <date of the presentation>

@@ -65,6 +65,7 @@ Sources: needs N-01 to N-25 (teacher interview, `raw-needs.csv`), `Brief` (case-
 | FR-32 | The system shall delete the personal data of an event's participants one year after the event. | UR-15 | - | N-19 |
 | FR-33 | The system shall show an administrator the existing club activities when a new club is reviewed. | UR-08 | - | N-07 |
 | FR-34 | The system shall show a club leader the status of an event request (Submitted, Approved or Rejected). | UR-02 | - | N-02, conflict C3 |
+| FR-35 | The system shall reject a second check-in of a student who is already CheckedIn for the event. | UR-11 | - | Brief |
 | NFR-01 | 99.5 % of registration requests succeed in the first 10 minutes after registration opens (Friday 18:00, about 1,500 requests); unplanned downtime is at most 3.6 hours per month. | UR-03 | Reliability | Lab-02 S1 |
 | NFR-02 | The check-in tick is shown within 1 second for 95 % of scans at up to 200 arrivals in 10 minutes on weak Wi-Fi. | UR-16 | Performance efficiency | Lab-02 S2 |
 | NFR-03 | 90 % of 10 test users find an event and register in at most 4 taps and 60 seconds, without help, on mobile data. | UR-17 | Interaction capability | Lab-02 S3 |

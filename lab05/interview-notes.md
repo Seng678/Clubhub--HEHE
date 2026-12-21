@@ -1,8 +1,8 @@
 # Interview notes · ITC Club Hub
 
-Version 0.1 · 2026-12-15 · Team HEHE
-Client: Teacher, playing club president and organiser
-Interviewer: Sinath Naihouy · Notes: Mony Viseth Setha · Time-keeper: Phou Sekang
+Version 1.0 · 2026-12-16 · Team HEHE
+Client: Teacher, playing administrator / club advisor
+Interviewer: Sinath Naihouy · Notes: Mony Viseth Setha · Time-keeper: Sov Kenkimseng
 
 ## Q1 · Role with the student clubs
 "as an organizer"
@@ -65,3 +65,5 @@ Example of a rejection: "The club is rejected because there are only two members
 6. What happens at the door if the hall Wi-Fi drops? → Answer:
 7. If 100 students arrive within ten minutes, how fast must check-in be? → Answer:
 8. What should a first-time student be able to do alone, and in how much time? → Answer:
+9. How long before an event should the reminder arrive? → Answer:
+10. Is it correct that cancellations close 24 hours before the start for all events? → Answer:
