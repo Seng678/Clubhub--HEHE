@@ -45,7 +45,8 @@ Example of a rejection: "The club is rejected because there are only two members
 ## Q13 · The worry if an event is posted without review
 "The event will affect a group of users. If they did something like illegal or break something, it will affect the image of the department. And also the club itself, maybe there's no more people to join later because they think the event is not good. That's what the most worry. So we need to screen it before."
 
-## Q14 · Anything missed (asked by the team: personal data)
+## Q14 · Anything missed
+The teacher said we should have asked about personal data protection, then answered:
 "We keep the ID for the student. For the guest, we don't have the ID, but we need the name, the email, and optionally the phone number, for contact when there's something happen. And if they're interested, they want to join the next event, and if they allow, we will send them the email for the next event. The information, we keep only one year, and not share to third party."
 
 ## Adjectives turned into numbers
@@ -67,3 +68,4 @@ Example of a rejection: "The club is rejected because there are only two members
 8. What should a first-time student be able to do alone, and in how much time? → Answer:
 9. How long before an event should the reminder arrive? → Answer:
 10. Is it correct that cancellations close 24 hours before the start for all events? → Answer:
+11. What is the minimum number of members a club needs to be approved? (Q5: heard as "big three member"; a club with two members was rejected) → Answer:
