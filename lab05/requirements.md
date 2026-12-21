@@ -1,6 +1,6 @@
 # Requirements (classified) · ITC Club Hub
 
-Version 0.3 · 2026-12-16 · Team HEHE
+Version 0.4 · 2026-12-21 · Team HEHE
 
 Sources: needs N-01 to N-25 (teacher interview, `raw-needs.csv`), `Brief` (case-study brief), `Lab-02 S1` to `Lab-02 S6` (quality attribute scenarios), `Lab-03` (data inventory).
 
@@ -66,7 +66,7 @@ Sources: needs N-01 to N-25 (teacher interview, `raw-needs.csv`), `Brief` (case-
 | FR-33 | The system shall show an administrator the existing club activities when a new club is reviewed. | UR-08 | - | N-07 |
 | FR-34 | The system shall show a club leader the status of an event request (Submitted, Approved or Rejected). | UR-02 | - | N-02, conflict C3 |
 | FR-35 | The system shall reject a second check-in of a student who is already CheckedIn for the event. | UR-11 | - | Brief |
-| NFR-01 | 99.5 % of registration requests succeed in the first 10 minutes after registration opens (Friday 18:00, about 1,500 requests); unplanned downtime is at most 3.6 hours per month. | UR-03 | Reliability | Lab-02 S1 |
+| NFR-01 | 99.5 % of registration requests succeed in the first 10 minutes after registration opens (Friday 18:00, about 1,500 requests). | UR-03 | Reliability | Lab-02 S1 |
 | NFR-02 | The check-in tick is shown within 1 second for 95 % of scans at up to 200 arrivals in 10 minutes on weak Wi-Fi. | UR-16 | Performance efficiency | Lab-02 S2 |
 | NFR-03 | 90 % of 10 test users find an event and register in at most 4 taps and 60 seconds, without help, on mobile data. | UR-17 | Interaction capability | Lab-02 S3 |
 | NFR-04 | 100 % of 20 requests by a student for another club's attendance list are rejected, return 0 personal records and are logged within 1 minute. | UR-15 | Security | Lab-02 S4 |
@@ -78,7 +78,8 @@ Sources: needs N-01 to N-25 (teacher interview, `raw-needs.csv`), `Brief` (case-
 | NFR-10 | The system shall not share personal data with third parties. | UR-15 | Security | N-25 |
 | NFR-11 | The system shall not collect national ID, home address or GPA. | UR-15 | Security | Lab-03 not collected |
 | NFR-12 | The system shall send check-ins recorded offline within 60 seconds after the connection returns, with 0 check-ins lost (value to be confirmed with the client, open question 6). | UR-16 | Reliability | Lab-02 S2 |
-| NFR-13 | 100 % of requests by an organiser for the attendance list of an event they do not organise are rejected. | UR-15 | Security | Lab-03 visibility |
+| NFR-13 | 100 % of 20 test requests by an organiser for the attendance list of an event they do not organise are rejected. | UR-15 | Security | Lab-03 visibility |
+| NFR-14 | Unplanned downtime is at most 3.6 hours in a 720-hour month (99.5 % availability). | UR-03 | Reliability | Lab-02 S1 |
 
 ## Rejected or deferred needs
 
