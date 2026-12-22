@@ -260,7 +260,7 @@ Scenario: Phone number is optional
 ### US-13 · Check in a student at the door
 **As an** organiser **I want** to check in a registered student by student ID
 **so that** I know who really came and the queue stays short.
-Priority: Must · Source: FR-13, FR-14, FR-22 · Size: 5
+Priority: Must · Source: FR-13, FR-14, FR-35 · Size: 5
 
 ```gherkin
 Scenario: Registered student
