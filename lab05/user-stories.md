@@ -9,7 +9,7 @@ Domain words: Club, Event, Student, Registration, ClubStatus, RegistrationStatus
 ### US-01 · Register a club
 **As a** club leader **I want** to register my club
 **so that** it can publish events once it is approved.
-Priority: TBD · Source: FR-09 · Size: TBD
+Priority: Must · Source: FR-09 · Size: 3
 
 ```gherkin
 Scenario: New club is pending
@@ -27,7 +27,7 @@ Scenario: Duplicate club name
 ### US-02 · Approve or reject a club
 **As an** administrator **I want** to approve or reject a pending club
 **so that** only clubs that Student Affairs knows can run events.
-Priority: TBD · Source: FR-10 · Size: TBD
+Priority: Must · Source: FR-10 · Size: 3
 
 ```gherkin
 Scenario: Approve a pending club
@@ -43,34 +43,33 @@ Scenario: Decide on a club that is not pending
   And the ClubStatus stays Rejected
 ```
 
-### US-03 · Publish an event
-**As a** club leader **I want** to publish an event with title, date and time, location, capacity and description
-**so that** students can find and join it on the same day I decide to run it.
-Priority: TBD · Source: FR-08, FR-11 · Size: TBD
+### US-03 · Request and publish an event
+**As a** club leader **I want** to request an event
+**so that** students can join it once the administrator approves it.
+Priority: Must · Source: FR-08, FR-11, FR-22 · Size: 5
 
 ```gherkin
-Scenario: Approved club publishes an event
+Scenario: Approved request becomes visible
   Given "Robotics Club" has ClubStatus Approved
-  When I publish "Arduino 101" on 2026-12-24 at 17:00 in "F-201" with capacity 50
-  Then the event is visible in the list of upcoming events at once
-  And its capacity is 50
+  And I requested "Arduino 101" with all required fields
+  When the administrator approves the request
+  Then "Arduino 101" appears in the list of upcoming events
 
-Scenario: Club that is not approved cannot publish
+Scenario: Request waiting for approval is hidden
+  Given I requested "Arduino 101" and it is not yet approved
+  When a student opens the list of upcoming events
+  Then "Arduino 101" is not shown
+
+Scenario: Club that is not approved cannot request
   Given "Chess Club" has ClubStatus Pending
-  When I publish "Chess Night"
-  Then the event is rejected with "Only approved clubs can publish events"
-  And the list of upcoming events does not contain "Chess Night"
-
-Scenario: Capacity is not a positive number
-  Given "Robotics Club" has ClubStatus Approved
-  When I publish "Arduino 101" with capacity 0
-  Then the event is rejected with "Capacity must be at least 1"
+  When I request the event "Chess Night"
+  Then the request is rejected with "Only approved clubs can request events"
 ```
 
 ### US-04 · Hide a published event
 **As an** administrator **I want** to hide a published event
 **so that** I can stop misuse without approving every event in advance (decision C3).
-Priority: TBD · Source: FR-19 · Size: TBD
+Priority: Won't · Source: FR-19 · Size: 2
 
 ```gherkin
 Scenario: Hide an event
@@ -87,7 +86,7 @@ Scenario: Hide an event that does not exist
 ### US-05 · Set the cancellation deadline of an event
 **As an** organiser **I want** to set a longer cancellation deadline for an event
 **so that** I know the final headcount before I order food and print badges (decision C2).
-Priority: TBD · Source: FR-18, FR-06 · Size: TBD
+Priority: Won't · Source: FR-18, FR-06 · Size: 3
 
 ```gherkin
 Scenario: Organiser sets 48 hours
@@ -110,7 +109,7 @@ Scenario: Upper boundary
 ### US-06 · Browse upcoming events
 **As a** student **I want** to see the upcoming events of all approved clubs in one place
 **so that** I do not miss events that are announced in many Telegram and Facebook groups.
-Priority: TBD · Source: FR-01 · Size: TBD
+Priority: Must · Source: FR-01 · Size: 3
 
 ```gherkin
 Scenario: Events of several clubs are listed
@@ -132,7 +131,7 @@ Scenario: No events
 ### US-07 · Register for an event
 **As a** student **I want** to register for an event
 **so that** I have a place and the organiser knows I am coming.
-Priority: TBD · Source: FR-02, FR-04, FR-05 · Size: TBD
+Priority: Must · Source: FR-02, FR-04, FR-05 · Size: 5
 
 ```gherkin
 Scenario: Successful registration
@@ -158,7 +157,7 @@ Scenario: Event in the past
 ### US-08 · Be stopped when an event is full
 **As a** student **I want** to see clearly that an event is full
 **so that** I do not travel to an overcrowded room (the 70 students in a 50-seat room of Q4).
-Priority: TBD · Source: FR-03 · Size: TBD
+Priority: Must · Source: FR-03 · Size: 3
 
 ```gherkin
 Scenario: Last place is taken
@@ -177,7 +176,7 @@ Scenario: Registration for a full event
 ### US-09 · Cancel a registration
 **As a** student **I want** to cancel my registration before the deadline
 **so that** my place is free for another student and the club does not waste food.
-Priority: TBD · Source: FR-06, FR-07 · Size: TBD
+Priority: Must · Source: FR-06, FR-07 · Size: 3
 
 ```gherkin
 Scenario: Cancel just before the deadline (24 h 01 min before the start)
@@ -192,18 +191,12 @@ Scenario: Cancel just after the deadline (23 h 59 min before the start)
   When I cancel my registration
   Then the cancellation is rejected with "Cancellation closed"
   And my RegistrationStatus stays Registered
-
-Scenario: Longer deadline set by the organiser
-  Given the cancellation deadline of "Workshop" is 48 hours
-  And I am Registered for "Workshop" which starts in 47 hours and 59 minutes
-  When I cancel my registration
-  Then the cancellation is rejected with "Cancellation closed"
 ```
 
 ### US-10 · Receive a reminder
 **As a** student **I want** a reminder before an event I registered for
 **so that** I remember to come or cancel in time.
-Priority: TBD · Source: FR-12, NFR-09 · Size: TBD
+Priority: Should · Source: FR-12, NFR-09 · Size: 5
 
 ```gherkin
 Scenario: Reminder for a student who opted in
@@ -226,7 +219,7 @@ Scenario: No reminder after cancellation
 ### US-11 · Join a waiting list
 **As a** student **I want** to join a waiting list when an event is full
 **so that** I get a place if someone cancels.
-Priority: TBD · Source: FR-17 · Size: TBD
+Priority: Should · Source: FR-17 · Size: 5
 
 ```gherkin
 Scenario: Join the waiting list
@@ -244,7 +237,7 @@ Scenario: Waiting list on an event with free places
 ### US-12 · Consent to be called about an event
 **As a** student **I want** to decide whether the organiser may call me about an event
 **so that** I keep my phone number private unless I agree.
-Priority: TBD · Source: FR-20, NFR-10 · Size: TBD
+Priority: Won't · Source: FR-20, NFR-10 · Size: 3
 
 ```gherkin
 Scenario: Student gives consent
@@ -267,7 +260,7 @@ Scenario: Phone number is optional
 ### US-13 · Check in a student at the door
 **As an** organiser **I want** to check in a registered student by student ID
 **so that** I know who really came and the queue stays short.
-Priority: TBD · Source: FR-13, FR-14, FR-22 · Size: TBD
+Priority: Must · Source: FR-13, FR-14, FR-22 · Size: 5
 
 ```gherkin
 Scenario: Registered student
@@ -291,7 +284,7 @@ Scenario: Student already checked in
 ### US-14 · Check in when the Wi-Fi is down
 **As an** organiser **I want** check-in to keep working without a network
 **so that** a Wi-Fi drop in the hall does not create a queue outside.
-Priority: TBD · Source: FR-21, NFR-12 · Size: TBD
+Priority: Should · Source: FR-21, NFR-12 · Size: 8
 
 ```gherkin
 Scenario: Offline check-in is stored
@@ -312,7 +305,7 @@ Scenario: Sync after the connection returns
 ### US-15 · See attendance of my event
 **As an** organiser **I want** to see how many registered students came
 **so that** I can plan the headcount before the event and report it afterwards.
-Priority: TBD · Source: FR-15, NFR-13 · Size: TBD
+Priority: Should · Source: FR-15, NFR-13 · Size: 3
 
 ```gherkin
 Scenario: Counts before and after the start
@@ -330,7 +323,7 @@ Scenario: Event of another organiser
 ### US-16 · Reach students who consented to a call
 **As an** organiser **I want** to see the phone number of consenting students who did not show up
 **so that** I can call them and free the place or learn why.
-Priority: TBD · Source: FR-20 · Size: TBD
+Priority: Won't · Source: FR-20 · Size: 3
 
 ```gherkin
 Scenario: Consenting no-show
@@ -347,7 +340,7 @@ Scenario: Student without consent
 ### US-17 · Monthly activity report
 **As an** administrator **I want** a monthly report of events and attendees per club
 **so that** I can see which clubs are active.
-Priority: TBD · Source: FR-16 · Size: TBD
+Priority: Should · Source: FR-16 · Size: 5
 
 ```gherkin
 Scenario: Report for a month
