@@ -37,6 +37,7 @@ FR-35,"Brief, UR-11",US-13,TBD (Lab-06),RegistrationService_RejectsSecondCheckIn
 FR-36,"N-05, N-06, UR-08",US-01,TBD (Lab-06),ClubService_RejectsMissingMemberList,planned
 FR-37,"N-05, N-08, UR-08",US-02,TBD (Lab-06),ClubService_RequiresRejectionReason,planned
 FR-38,"Brief, UR-18",US-11,TBD (Lab-06),RegistrationService_PromotesOldestWaitlisted,planned
+FR-39,"CR-001, Lab-05 validation F2",US-09,TBD (Lab-06),RegistrationUi_ShowsCancellationDeadline,planned
 NFR-01,"Lab-02 S1 (QAS-01), UR-03",,TBD (Lab-06),Performance_AcceptsRegistrationPeak,gap
 NFR-02,"Lab-02 S2 (QAS-02), UR-16",US-13,TBD (Lab-06),Performance_ConfirmsCheckInWithinOneSecond,planned
 NFR-03,"Lab-02 S3 (QAS-03), UR-17",US-07,TBD (Lab-06),Usability_RegistersWithinSixtySeconds,planned

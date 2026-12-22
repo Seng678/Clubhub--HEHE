@@ -1,0 +1,96 @@
+<!-- lab05/prototype/index.html · open index.html#events · reload to reset between users -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Club Hub prototype</title>
+<style>
+  body { font-family: "Comic Sans MS", "Segoe Print", sans-serif; background: #fff; color: #222; margin: 0; }
+  section { display: none; max-width: 360px; margin: 1rem auto; padding: 1rem; border: 2px dashed #777; }
+  section:target { display: block; }
+  a.box, button { display: block; width: 100%; box-sizing: border-box; margin: .6rem 0; padding: .7rem;
+    border: 2px solid #444; border-radius: 4px; background: #eee; color: #222; font: inherit; text-align: left; text-decoration: none; cursor: pointer; }
+  button { text-align: center; }
+  nav { margin-top: 2rem; font-size: .85rem; }
+</style>
+</head>
+<body>
+<section id="events">
+  <h1>Upcoming events</h1>
+  <a class="box" href="#event-e01">Robotics Workshop<br>Thu 14 Jan, 14:00 · Lab F-301 · <span id="left1">3 places left</span></a>
+  <a class="box" href="#event-e02">Debate Night<br>Sat 16 Jan, 18:00 · Amphi A · FULL</a>
+  <a class="box" href="#event-e05">Photo Walk<br>Mon 18 Jan, 07:00 · Main Gate · 25 places left</a>
+  <nav><a href="#my">My registrations</a></nav>
+</section>
+
+<section id="event-e01">
+  <h2>Robotics Workshop</h2>
+  <p>Thu 14 Jan, 14:00 · Lab F-301</p>
+  <p id="left1b">3 places left</p>
+  <p id="msg1" role="status"></p>
+  <button onclick="register()">Register</button>
+  <a href="#events">Back</a>
+</section>
+
+<section id="confirm-e01">
+  <h2>You are registered</h2>
+  <p>Robotics Workshop<br>Thu 14 Jan, 14:00 · Lab F-301</p>
+  <a class="box" href="#events">Back to events</a>
+  <nav><a href="#my">My registrations</a></nav>
+</section>
+
+<section id="event-e02">
+  <h2>Debate Night</h2>
+  <p>Sat 16 Jan, 18:00 · Amphi A</p>
+  <p><strong>FULL</strong></p>
+  <button onclick="waitlist()">Join waiting list</button>
+  <a href="#events">Back</a>
+</section>
+
+<section id="confirm-wait">
+  <h2>You are on the waiting list</h2>
+  <p>Debate Night, Sat 16 Jan, 18:00</p>
+  <a class="box" href="#events">Back to events</a>
+  <nav><a href="#my">My registrations</a></nav>
+</section>
+
+<section id="event-e05">
+  <h2>Photo Walk</h2>
+  <p>Mon 18 Jan, 07:00 · Main Gate · 25 places left</p>
+  <p><em>Not part of this test.</em></p>
+  <a href="#events">Back</a>
+</section>
+
+<section id="my">
+  <h1>My registrations</h1>
+  <div id="list"></div>
+  <p id="msgmy" role="status"></p>
+  <a href="#events">Back to events</a>
+</section>
+
+<script>
+// "git" is already registered and starts in less than 24 h, so its cancellation is rejected (FR-06).
+const regs = { git: "Registered" };
+const info = { git: "Intro to Git · today, 17:30", e01: "Robotics Workshop · Thu 14 Jan, 14:00", e02: "Debate Night · Sat 16 Jan, 18:00" };
+function draw() {
+  const left = (regs.e01 ? 2 : 3) + " places left";
+  left1.textContent = left1b.textContent = left;
+  list.innerHTML = Object.keys(regs).map(k =>
+    `<p>${info[k]}<br>${regs[k]}</p><button onclick="cancelReg('${k}')">Cancel</button>`).join("") || "<p>No registrations</p>";
+}
+function register() {
+  if (regs.e01) { msg1.textContent = "Already registered"; return; }
+  regs.e01 = "Registered"; draw(); location.hash = "confirm-e01";
+}
+function waitlist() { regs.e02 = "Waitlisted"; draw(); location.hash = "confirm-wait"; }
+function cancelReg(k) {
+  if (k === "git") { msgmy.textContent = "Cancellation closed"; return; }
+  delete regs[k]; msg1.textContent = ""; msgmy.textContent = "Registration cancelled"; draw();
+}
+addEventListener("hashchange", () => msgmy.textContent = "");
+if (!location.hash) location.hash = "events";
+draw();
+</script>
+</body>
+</html>

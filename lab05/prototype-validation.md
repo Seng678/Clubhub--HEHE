@@ -1,0 +1,46 @@
+# Lab-05 · Prototype validation (SRS v1.0)
+
+Prototype: `prototype/index.html#events`
+
+## Tasks (read aloud, one at a time)
+1. "You want to go to the Robotics Workshop. Sign up for it."
+2. "A friend told you about Debate Night. Try to get a place."
+3. "You can no longer go to the Robotics Workshop. Cancel it."
+
+## Think-aloud instructions (say this to the user)
+"We are testing the prototype, not you. Please say everything you are thinking: what you look for,
+what you expect, what confuses you. I will not help during a task. If you are stuck, say so and
+we move on. It is unfinished on purpose."
+
+## What the observer records
+Start and stop time of each task, exact words (quotes), hesitations of more than 3 seconds,
+wrong taps, questions asked, and whether the task was completed. Do not help.
+Stop a task after 3 minutes. Reload the page between users, not between tasks.
+
+## Session notes
+| User | Who (not in our team) | Date | Device |
+|------|------------------------|------|--------|
+| U1 | | | |
+| U2 | | | |
+
+| User | Task | Time (s) | Done? | Where they hesitated | Their words |
+|------|------|----------|-------|----------------------|-------------|
+| U1 | 1 | | | | |
+| U1 | 2 | | | | |
+| U1 | 3 | | | | |
+| U2 | 1 | | | | |
+| U2 | 2 | | | | |
+| U2 | 3 | | | | |
+
+After the tasks ask: "What did you expect to happen that didn't?" and
+"Open My registrations. What do you think would happen if you cancelled Intro to Git?"
+(then let them try).
+
+## Findings
+Severity: Critical = task failed, Major = wrong belief or missing rule, Minor = delay only.
+
+| # | Finding | User | Severity | Affects | Action |
+|---|---------|------|----------|---------|--------|
+| F1 | | | | | |
+| F2 | | | | | |
+| F3 | | | | | |

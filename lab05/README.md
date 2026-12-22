@@ -29,7 +29,7 @@ Points were agreed by the team; MoSCoW and value were agreed by the client.
 | Iteration plan | lab04/iteration-plan.md | 4a5d708 |
 
 ## Backlog
-Must share: 30 SP / 56 SP = 54% (limit 60 %)
+Must share: 31 SP / 57 SP = 54% (limit 60 %)
 
 Won't stories are not counted. US-04 and US-05 rely on withdrawn requirements (FR-19, FR-18). US-12 and US-16 collect student phone numbers, which NFR-07 does not allow.
 
@@ -67,3 +67,4 @@ These requirements have no user story yet:
 | Date | Version | What changed | Who |
 |------|---------|--------------|-----|
 | 2026-12-22 | 0.1 | Backlog, traceability matrix, README and story fixes | Phou Sekang |
+| 2026-12-22 | SRS 1.1 | CR-001: FR-39 added; US-09 3 to 4 points; matrix updated | Team HEHE |
