@@ -41,3 +41,17 @@ Sent to the partner team as GitHub issue: https://github.com/DommCoding/clubhub-
 
 | Their id | Finding | Our answer (fixed in version 1.0, or why not) |
 |----------|---------|-----------------------------------------------|
+| R-01 | "upcoming events" has no time boundary | Fixed in 1.0: FR-01 now lists approved events whose start time is later than the current time. |
+| R-02 | FR-09 combines club creation and member list | Fixed in 1.0: FR-09 only creates the Pending club; the member list moved to the new FR-36. |
+| R-03 | FR-10 combines the decision and the reason | Fixed in 1.0: FR-10 only sets Approved or Rejected; the reason is the new FR-37. |
+| R-04 | No rule for a cancellation freeing a place on the waiting list | Fixed in 1.0: new FR-38 promotes the oldest Waitlisted registration (first come, first served). |
+| R-05 | FR-31 shows student e-mails, NFR-07 stores only the student ID | Fixed in 1.0: FR-31 shows guest e-mails and student IDs; new assumption A-10 says how students are contacted, to be confirmed by the client. |
+| R-06 | Reminders and e-mail consent not reconciled | Fixed in 1.0: NFR-09 covers e-mails that promote future events; the FR-12 reminder is a service message (assumption A-11, to be confirmed). |
+| R-07 | NFR-03 needs mobile, but release 1 is a CLI | Fixed in 1.0: NFR-03 and NFR-06 now apply to the PWA prototype, with a note in section 3.3. |
+| R-08 | "about 1,500 requests" is not an exact target | Fixed in 1.0: NFR-01 now says 1,500 requests within those 10 minutes. |
+| Check 2 | FR-24 "overlapping times" undefined | Fixed in 1.0: FR-24 defines overlap with start and end (start plus duration). |
+| Check 5 | Exact start time and waiting-list place not covered | Fixed in 1.0: FR-05 rejects a start time that is not later than now (tested at the current minute); the waiting list is FR-38. |
+| Check 6 | FR-20, FR-32 and the phone withdrawal rule not reconciled | Fixed in 1.0: FR-20 now says the phone number is deleted at once on withdrawal; FR-32 covers the general one-year rule. |
+| Check 7 | Scope too large for two sprints | No change: the Should and Could items (offline sync, reports, waiting list) can be dropped without breaking release 1. We confirm the priorities in the Task 5 planning session. |
+| Check 8 | NFR-10 and NFR-11 have no number | No change: both are prohibitions checked by inspection of every interface and stored field. The result is pass or fail, so a number would add nothing. |
+| Check 1 | FR-18 and FR-19 skipped | No change: ids are never reused; both are listed in section 5.3 as withdrawn. |

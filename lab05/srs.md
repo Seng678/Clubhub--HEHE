@@ -4,6 +4,7 @@ Structure adapted from ISO/IEC/IEEE 29148:2018
 | Version | Date | Author | Change |
 |---------|------|--------|--------|
 | 0.1 | 2026-12-21 | Team HEHE (owner: Sinath Naihouy, Product Owner) | First draft from requirements.md v0.4 |
+| 1.0 | 2026-12-22 | Team HEHE | Baseline after peer review by Team 1 (issue #7): FR-01, FR-05, FR-09, FR-10, FR-20, FR-24, FR-31, NFR-01, NFR-03, NFR-06, NFR-09 reworded; FR-36 to FR-38 added; assumptions A-10 and A-11 added |
 
 ## 1 Introduction
 ### 1.1 Purpose
@@ -76,7 +77,7 @@ This document states what ITC Club Hub shall do and how well it shall do it. Its
 | `data/students.csv`, `data/registrations.csv`, `data/clubs.csv` | planned | fields as in section 3.6 |
 
 ### 3.2 Functions
-- FR-01 The system shall list all upcoming events that an administrator has approved.
+- FR-01 The system shall list all events that an administrator has approved and whose start time is later than the current time.
   Priority: Must · Source: N-03, UR-03 · Verification: test
 - FR-02 The system shall register a student for an event and set the Registration to Registered.
   Priority: Must · Source: Brief, UR-03 · Verification: test
@@ -84,7 +85,7 @@ This document states what ITC Club Hub shall do and how well it shall do it. Its
   Priority: Must · Source: Brief, UR-04 · Verification: test
 - FR-04 The system shall reject a second registration of the same student for the same event.
   Priority: Must · Source: Brief, UR-04 · Verification: test
-- FR-05 The system shall reject a registration for an event whose start time is in the past.
+- FR-05 The system shall reject a registration for an event whose start time is not later than the current time.
   Priority: Must · Source: Brief, UR-04 · Verification: test
 - FR-06 The system shall reject a cancellation made less than 24 hours before the event start.
   Priority: Must · Source: Brief, UR-05 · Verification: test
@@ -92,9 +93,9 @@ This document states what ITC Club Hub shall do and how well it shall do it. Its
   Priority: Must · Source: Brief, UR-05 · Verification: test
 - FR-08 The system shall allow only clubs with status Approved to request events.
   Priority: Must · Source: Brief, UR-01 · Verification: test
-- FR-09 The system shall create a registered club with status Pending and require a list of its members.
+- FR-09 The system shall create a registered club with status Pending.
   Priority: Must · Source: N-05, N-06, UR-08 · Verification: test
-- FR-10 The system shall allow an administrator to set a Pending club to Approved or Rejected and record a reason for a rejection.
+- FR-10 The system shall allow an administrator to set a Pending club to Approved or Rejected.
   Priority: Must · Source: N-05, N-08, UR-08 · Verification: test
 - FR-11 The system shall require a goal, a duration, a maximum number of participants, a title, a start date and time, a location and a description for an event request.
   Priority: Must · Source: N-01, UR-01 · Verification: test
@@ -110,7 +111,7 @@ This document states what ITC Club Hub shall do and how well it shall do it. Its
   Priority: Should · Source: N-17, UR-12 · Verification: test
 - FR-17 When an event is full, the system shall set new registrations to Waitlisted.
   Priority: Should · Source: Brief, UR-18 · Verification: test
-- FR-20 The system shall store a guest's phone number only if the guest provides it, and use it only to contact the guest about an event.
+- FR-20 The system shall store a guest's phone number only if the guest provides it, and use it only to contact the guest about an event, and delete it at once when the guest withdraws it.
   Priority: Should · Source: N-23, UR-15 · Verification: inspection
 - FR-21 The system shall let an organiser record a check-in without a network connection and send it when the connection returns.
   Priority: Should · Source: Lab-02 S2, UR-16 · Verification: test
@@ -118,7 +119,7 @@ This document states what ITC Club Hub shall do and how well it shall do it. Its
   Priority: Must · Source: N-02, N-22, UR-02 · Verification: test
 - FR-23 The system shall reject a club registration that lists fewer than three members.
   Priority: Must · Source: N-06, UR-08 · Verification: test
-- FR-24 The system shall warn an administrator when two events use the same room at overlapping times.
+- FR-24 The system shall warn an administrator when two events use the same room and the start of one is earlier than the end (start plus duration) of the other.
   Priority: Should · Source: N-10, UR-09 · Verification: test
 - FR-25 The system shall show an administrator the events with fewer than two registrations before their start.
   Priority: Could · Source: N-09, N-12, UR-09 · Verification: test
@@ -132,7 +133,7 @@ This document states what ITC Club Hub shall do and how well it shall do it. Its
   Priority: Should · Source: N-14, UR-07 · Verification: demonstration
 - FR-30 The system shall let an organiser register a guest at the event only while the number of registrations is below the capacity.
   Priority: Should · Source: N-20, N-21, UR-14 · Verification: test
-- FR-31 The system shall show an organiser the e-mail address of the students who joined the event.
+- FR-31 The system shall show an organiser the e-mail address of the guests who joined the event and the student ID of the students who joined it.
   Priority: Could · Source: N-18, UR-13 · Verification: demonstration
 - FR-32 The system shall delete the personal data of an event's participants one year after the event.
   Priority: Must · Source: N-19, UR-15 · Verification: test
@@ -142,11 +143,19 @@ This document states what ITC Club Hub shall do and how well it shall do it. Its
   Priority: Should · Source: N-02, conflict C3, UR-02 · Verification: test
 - FR-35 The system shall reject a second check-in of a student who is already CheckedIn for the event.
   Priority: Must · Source: Brief, UR-11 · Verification: test
+- FR-36 The system shall reject the registration of a club that has no list of members.
+  Priority: Must · Source: N-05, N-06, UR-08 · Verification: test
+- FR-37 The system shall record a reason when an administrator sets a club to Rejected, and reject the decision if the reason is empty.
+  Priority: Must · Source: N-05, N-08, UR-08 · Verification: test
+- FR-38 When a Registration is cancelled and the event has Waitlisted registrations, the system shall set the oldest Waitlisted registration to Registered (first come, first served).
+  Priority: Should · Source: Brief, UR-18 · Verification: test
 
 ### 3.3 Usability (interaction capability)
-- NFR-03 The system shall let 90 % of 10 test users, without help and on mobile data, find an event and register in at most 4 taps and 60 seconds.
+NFR-03 and NFR-06 apply to the modelled PWA (ADR-001), measured on a prototype; release 1 is a command-line program (CON-04).
+
+- NFR-03 The PWA prototype shall let 90 % of 10 test users, without help and on mobile data, find an event and register in at most 4 taps and 60 seconds.
   Priority: Should · Source: Lab-02 S3 (QAS-03), UR-17 · Verification: demonstration
-- NFR-06 The system shall pass 100 % of 12 test cases on 3 devices (one Android phone with Chrome, one iPhone with Safari, one desktop with Chrome).
+- NFR-06 The PWA prototype shall pass 100 % of 12 test cases on 3 devices (one Android phone with Chrome, one iPhone with Safari, one desktop with Chrome).
   Priority: Should · Source: Lab-02 S6 (QAS-06), UR-17 · Verification: test
 
 ### 3.4 Performance (performance efficiency)
@@ -154,7 +163,7 @@ This document states what ITC Club Hub shall do and how well it shall do it. Its
   Priority: Must · Source: Lab-02 S2 (QAS-02), UR-16 · Verification: test
 
 ### 3.5 Reliability (reliability)
-- NFR-01 The system shall accept at least 99.5 % of registration requests during the first 10 minutes after registration opens, at a peak of about 1,500 requests on a Friday at 18:00.
+- NFR-01 The system shall accept at least 99.5 % of registration requests during the first 10 minutes after registration opens, at a peak of 1,500 requests within those 10 minutes on a Friday at 18:00.
   Priority: Must · Source: Lab-02 S1 (QAS-01), UR-03 · Verification: analysis
 - NFR-14 The system shall have at most 3.6 hours of unplanned downtime in a 720-hour month.
   Priority: Should · Source: Lab-02 S1 (QAS-01), UR-03 · Verification: analysis
@@ -181,7 +190,7 @@ Personal data is stored as in the table below (from the Lab-03 data inventory, u
   Priority: Must · Source: N-23, Lab-03 id, UR-15 · Verification: inspection
 - NFR-08 The system shall store name, e-mail and optional phone for guests and keep them for one year after the event.
   Priority: Must · Source: N-23, N-19, UR-15 · Verification: inspection
-- NFR-09 The system shall send e-mails about future events only to people who gave consent, with consent off by default.
+- NFR-09 The system shall send e-mails that promote future events only to people who gave consent, with consent off by default; the reminder of FR-12 for an event the person registered for is not such an e-mail.
   Priority: Must · Source: N-24, Lab-03 remindByEmail, UR-15 · Verification: test
 - NFR-10 The system shall not share personal data with third parties.
   Priority: Must · Source: N-25, UR-15 · Verification: inspection
@@ -209,16 +218,16 @@ Methods: test (an automated or scripted test passes or fails), demonstration (th
 
 | Id | Method | How |
 |----|--------|-----|
-| FR-01 | test | CSV with approved and unapproved events: only approved ones are listed |
+| FR-01 | test | CSV with approved and unapproved events, some in the past: only approved events that start later than now are listed |
 | FR-02 | test | register a student; the Registration is Registered |
 | FR-03 | test | fill an event to capacity, then register one more: rejected |
 | FR-04 | test | register the same student twice: second one rejected |
-| FR-05 | test | register for an event that started in the past: rejected |
+| FR-05 | test | register for an event that started in the past and for one that starts at the current minute: both rejected |
 | FR-06 | test | cancel at 24 h 1 min before start (accepted) and 23 h 59 min (rejected) |
 | FR-07 | test | cancel validly: status Cancelled and places left +1 |
 | FR-08 | test | a club with status Pending or Rejected requests an event: rejected |
-| FR-09 | test | register a club with and without a member list |
-| FR-10 | test | approve and reject a Pending club; rejection stores a reason |
+| FR-09 | test | register a club: its status is Pending |
+| FR-10 | test | approve and reject a Pending club: status Approved or Rejected |
 | FR-11 | test | submit an event request with each field missing in turn: rejected |
 | FR-12 | test | with a controlled clock, a reminder is produced at start minus 24 h |
 | FR-13 | test | check in a registered student: status CheckedIn |
@@ -226,7 +235,7 @@ Methods: test (an automated or scripted test passes or fails), demonstration (th
 | FR-15 | test | the counts equal the Registered and CheckedIn registrations |
 | FR-16 | test | one month of events: counts per club and the flag for a club with none |
 | FR-17 | test | register for a full event: Registration Waitlisted |
-| FR-20 | inspection | the guest phone field is empty unless given; used only by the contact function |
+| FR-20 | inspection | the guest phone field is empty unless given; used only by the contact function; withdrawing it erases it at once |
 | FR-21 | test | record check-ins in the queue while offline; they are sent on reconnect |
 | FR-22 | test | an unapproved event is absent from the student view |
 | FR-23 | test | register a club with 2 members (rejected) and 3 members (accepted) |
@@ -237,12 +246,15 @@ Methods: test (an automated or scripted test passes or fails), demonstration (th
 | FR-28 | demonstration | the administrator sees each club, its status and its latest weekly report |
 | FR-29 | demonstration | a club leader submits a weekly report |
 | FR-30 | test | register a guest below capacity (accepted) and at capacity (rejected) |
-| FR-31 | demonstration | the organiser sees the e-mail addresses of the event's students |
+| FR-31 | demonstration | the organiser sees the e-mail addresses of the event's guests and the IDs of its students |
 | FR-32 | test | with a controlled clock, data of events older than one year is deleted |
 | FR-33 | demonstration | the review screen lists the existing club activities |
 | FR-34 | test | the status moves Submitted, Approved or Rejected and is shown to the leader |
 | FR-35 | test | check in the same student twice: second one rejected |
-| NFR-03 | demonstration | usability session with 10 first-time users, timed and counted by the team |
+| FR-36 | test | register a club with an empty member list: rejected |
+| FR-37 | test | reject a club with a reason (stored) and with an empty reason (decision refused) |
+| FR-38 | test | event full with 2 Waitlisted; one cancellation: the older Waitlisted becomes Registered, the other stays |
+| NFR-03 | demonstration | usability session on the PWA prototype with 10 first-time users, timed and counted by the team |
 | NFR-06 | test | 12 manual test cases run on each device before the final demo |
 | NFR-02 | test | simulate 200 scans in 10 minutes with the network throttled and time each confirmation |
 | NFR-01 | analysis | load estimate and a replay of 1,500 requests against the registration function |
@@ -274,6 +286,8 @@ Methods: test (an automated or scripted test passes or fails), demonstration (th
 - A-07 The PWA and the HTTP API are modelled only; release 1 delivers the C++ core and the command-line interface.
 - A-08 The Lab-03 data inventory is updated to match section 3.6 (students store only the ID).
 - A-09 The request, approval and reporting steps depend on the head of department, who decides on every event request.
+- A-10 Students are contacted about an event they joined through their institute e-mail address derived from the student ID (FR-31); this is not stored by the system. To be confirmed by the client.
+- A-11 The reminder of FR-12 is a service message about an event the person registered for, so it needs no marketing consent (NFR-09). To be confirmed by the client.
 
 ### 5.2 Glossary of abbreviations
 | Abbreviation | Meaning |
