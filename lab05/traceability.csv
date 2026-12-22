@@ -1,0 +1,53 @@
+req_id,source,story_ids,design_element,test_name,status
+FR-01,"N-03, UR-03",US-06,TBD (Lab-06),EventService_ListsOnlyApprovedFutureEvents,planned
+FR-02,"Brief, UR-03",US-07,TBD (Lab-06),RegistrationService_RegistersStudent,planned
+FR-03,"Brief, UR-04",US-08,TBD (Lab-06),RegistrationService_RejectsWhenEventFull,planned
+FR-04,"Brief, UR-04",US-07,TBD (Lab-06),RegistrationService_RejectsDuplicate,planned
+FR-05,"Brief, UR-04",US-07,TBD (Lab-06),RegistrationService_RejectsPastEvent,planned
+FR-06,"Brief, UR-05",US-09,TBD (Lab-06),RegistrationService_RejectsLateCancellation,planned
+FR-07,"Brief, UR-05",US-09,TBD (Lab-06),RegistrationService_CancelFreesPlace,planned
+FR-08,"Brief, UR-01",US-03,TBD (Lab-06),EventService_RejectsRequestFromUnapprovedClub,planned
+FR-09,"N-05, N-06, UR-08",US-01,TBD (Lab-06),ClubService_CreatesPendingClub,planned
+FR-10,"N-05, N-08, UR-08",US-02,TBD (Lab-06),ClubService_ApprovesOrRejectsPendingClub,planned
+FR-11,"N-01, UR-01",US-03,TBD (Lab-06),EventService_RejectsMissingField,planned
+FR-12,"Brief, UR-06",US-10,TBD (Lab-06),ReminderService_RemindsOneDayBefore,planned
+FR-13,"Brief, UR-11",US-13,TBD (Lab-06),RegistrationService_ChecksInRegisteredStudent,planned
+FR-14,"Brief, UR-11",US-13,TBD (Lab-06),RegistrationService_RejectsUnregisteredCheckIn,planned
+FR-15,"Brief, N-15, UR-11",US-15,TBD (Lab-06),AttendanceService_CountsRegisteredAndCheckedIn,planned
+FR-16,"N-17, UR-12",US-17,TBD (Lab-06),ReportService_SummarisesMonthPerClub,planned
+FR-17,"Brief, UR-18",US-11,TBD (Lab-06),RegistrationService_WaitlistsWhenFull,planned
+FR-18,conflict C2,,,,withdrawn
+FR-19,conflict C3,,,,withdrawn
+FR-20,"N-23, UR-15",,TBD (Lab-06),GuestService_HandlesOptionalPhone,gap
+FR-21,"Lab-02 S2, UR-16",US-14,TBD (Lab-06),CheckInQueue_SendsAfterReconnect,planned
+FR-22,"N-02, N-22, UR-02",US-03,TBD (Lab-06),EventService_HidesUnapprovedEvent,planned
+FR-23,"N-06, UR-08",US-01,TBD (Lab-06),ClubService_RejectsFewerThanThreeMembers,planned
+FR-24,"N-10, UR-09",,TBD (Lab-06),EventService_WarnsOnRoomConflict,gap
+FR-25,"N-09, N-12, UR-09",,TBD (Lab-06),EventService_ListsUnderfilledEvents,gap
+FR-26,"N-13, UR-10",,TBD (Lab-06),EventService_StoresPreparationDeclaration,gap
+FR-27,"N-15, N-16, UR-12",,TBD (Lab-06),ReportService_ProvidesParticipantList,gap
+FR-28,"N-04, UR-07",,TBD (Lab-06),ClubService_ListsClubsWithReports,gap
+FR-29,"N-14, UR-07",,TBD (Lab-06),ClubService_AcceptsWeeklyReport,gap
+FR-30,"N-20, N-21, UR-14",,TBD (Lab-06),RegistrationService_LimitsGuestsToCapacity,gap
+FR-31,"N-18, UR-13",,TBD (Lab-06),AttendanceService_ShowsParticipantContacts,gap
+FR-32,"N-19, UR-15",,TBD (Lab-06),RetentionService_DeletesDataAfterOneYear,gap
+FR-33,"N-07, UR-08",,TBD (Lab-06),ClubService_ShowsExistingActivities,gap
+FR-34,"N-02, conflict C3, UR-02",,TBD (Lab-06),EventService_ShowsRequestStatus,gap
+FR-35,"Brief, UR-11",US-13,TBD (Lab-06),RegistrationService_RejectsSecondCheckIn,planned
+FR-36,"N-05, N-06, UR-08",US-01,TBD (Lab-06),ClubService_RejectsMissingMemberList,planned
+FR-37,"N-05, N-08, UR-08",US-02,TBD (Lab-06),ClubService_RequiresRejectionReason,planned
+FR-38,"Brief, UR-18",US-11,TBD (Lab-06),RegistrationService_PromotesOldestWaitlisted,planned
+NFR-01,"Lab-02 S1 (QAS-01), UR-03",,TBD (Lab-06),Performance_AcceptsRegistrationPeak,gap
+NFR-02,"Lab-02 S2 (QAS-02), UR-16",US-13,TBD (Lab-06),Performance_ConfirmsCheckInWithinOneSecond,planned
+NFR-03,"Lab-02 S3 (QAS-03), UR-17",US-07,TBD (Lab-06),Usability_RegistersWithinSixtySeconds,planned
+NFR-04,"Lab-02 S4 (QAS-04), UR-15",,TBD (Lab-06),Security_RejectsStudentAttendanceAccess,gap
+NFR-05,"Lab-02 S5 (QAS-05), UR-18",US-11,TBD (Lab-06),Maintainability_AddsWaitingListWithinLimit,planned
+NFR-06,"Lab-02 S6 (QAS-06), UR-17",,TBD (Lab-06),Portability_PassesOnThreeDevices,gap
+NFR-07,"N-23, Lab-03 id, UR-15",,TBD (Lab-06),Privacy_MasksStudentId,gap
+NFR-08,"N-23, N-19, UR-15",,TBD (Lab-06),Privacy_StoresOnlyGuestContactFields,gap
+NFR-09,"N-24, Lab-03 remindByEmail, UR-15",US-10,TBD (Lab-06),Privacy_RequiresEmailConsent,planned
+NFR-10,"N-25, UR-15",,TBD (Lab-06),Privacy_SharesNoDataWithThirdParties,gap
+NFR-11,"Lab-03 not collected, UR-15",,TBD (Lab-06),Privacy_CollectsNoForbiddenFields,gap
+NFR-12,"Lab-02 S2 (QAS-02), UR-16",US-14,TBD (Lab-06),CheckInQueue_SyncsWithinSixtySeconds,planned
+NFR-13,"Lab-03 (visibility), UR-15",US-15,TBD (Lab-06),Security_RejectsOtherOrganiserAccess,planned
+NFR-14,"Lab-02 S1 (QAS-01), UR-03",,TBD (Lab-06),Reliability_MeetsDowntimeLimit,gap
