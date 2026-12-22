@@ -5,6 +5,7 @@ Structure adapted from ISO/IEC/IEEE 29148:2018
 |---------|------|--------|--------|
 | 0.1 | 2026-12-21 | Team HEHE (owner: Sinath Naihouy, Product Owner) | First draft from requirements.md v0.4 |
 | 1.0 | 2026-12-22 | Team HEHE | Baseline after peer review by Team 1 (issue #7): FR-01, FR-05, FR-09, FR-10, FR-20, FR-24, FR-31, NFR-01, NFR-03, NFR-06, NFR-09 reworded; FR-36 to FR-38 added; assumptions A-10 and A-11 added |
+| 1.1 | 2026-12-22 | Team HEHE | CR-001 (Lab-05 prototype validation): FR-39 added |
 
 ## 1 Introduction
 ### 1.1 Purpose
@@ -148,6 +149,7 @@ This document states what ITC Club Hub shall do and how well it shall do it. Its
 - FR-37 The system shall record a reason when an administrator sets a club to Rejected, and reject the decision if the reason is empty.
   Priority: Must · Source: N-05, N-08, UR-08 · Verification: test
 - FR-38 When a Registration is cancelled and the event has Waitlisted registrations, the system shall set the oldest Waitlisted registration to Registered (first come, first served).
+- FR-39 The system shall show the cancellation deadline of an event on the event page, on the registration confirmation and in "My registrations".
   Priority: Should · Source: Brief, UR-18 · Verification: test
 
 ### 3.3 Usability (interaction capability)

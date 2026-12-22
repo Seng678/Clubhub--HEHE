@@ -20,18 +20,20 @@ Stop a task after 3 minutes. Reload the page between users, not between tasks.
 ## Session notes
 | User | Who (not in our team) | Date | Device |
 |------|------------------------|------|--------|
-| U1 | | | |
-| U2 | | | |
+| U1 | Pagna | 22/12/2026 | Our laptop |
+| U2 | Thean | 22/12/2026 | Our laptop |
 
 | User | Task | Time (s) | Done? | Where they hesitated | Their words |
 |------|------|----------|-------|----------------------|-------------|
-| U1 | 1 | | | | |
-| U1 | 2 | | | | |
-| U1 | 3 | | | | |
-| U2 | 1 | | | | |
-| U2 | 2 | | | | |
-| U2 | 3 | | | | |
+| U1 | 1 | 22 | yes | nothing | none |
+| U1 | 2 | 23 | yes | back to homepage | none |
+| U1 | 3 | 36 | yes | find register page | none |
+| U2 | 1 | 15 | yes | nothing | none |
+| U2 | 2 | 29 | yes | bcak to homepage | none |
+| U2 | 3 | 36 | yes | find register page | none |
 
+Session totals: U1 81.8 s, 6 wrong clicks. U2 80.5 s, 8 wrong clicks. Both completed the session.
+****
 After the tasks ask: "What did you expect to happen that didn't?" and
 "Open My registrations. What do you think would happen if you cancelled Intro to Git?"
 (then let them try).
@@ -41,6 +43,6 @@ Severity: Critical = task failed, Major = wrong belief or missing rule, Minor = 
 
 | # | Finding | User | Severity | Affects | Action |
 |---|---------|------|----------|---------|--------|
-| F1 | | | | | |
-| F2 | | | | | |
-| F3 | | | | | |
+| F1 | Hard to get back to the main page (4 wrong clicks each) | U1, U2 | Minor | Navigation | Add a visible Home/Back button on every screen |
+| F2 | Hard to find how to cancel (U1: 2 wrong clicks and went to register again; U2: 4 wrong clicks) | U1, U2 | Major | Cancel registration | Add a clear "Cancel registration" button on the registered event and in My registrations |
+| F3 | Expected a message such as "your register has been made" | U2 | Major | Registration feedback | Show a confirmation message after registering |
