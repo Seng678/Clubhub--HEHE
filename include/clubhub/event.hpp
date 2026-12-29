@@ -26,13 +26,15 @@ public:
 
     // Business rule: events in the past cannot be registered for.
     bool hasStarted(TimePoint now) const noexcept { return start_ <= now; }
-
+        bool isInPast(TimePoint now) const noexcept { return hasStarted(now); }
+    const std::string& description() const noexcept { return description_; }
 private:
     std::string id_;
     std::string title_;
     TimePoint start_;
     std::string location_;
     int capacity_;
+    std::string description_;
 };
 
 // "2026-10-14 14:00" -> TimePoint; throws std::invalid_argument
