@@ -8,7 +8,7 @@
 | Event title, start, location, capacity, description | title_, start_, location_, capacity_, description_ | ✓ |
 | Event isInPast, hasStarted | Event::isInPast, Event::hasStarted | ✓ |
 | class Student | student.hpp | ✓ |
-| Student studentId | id_ (getter studentId() not added yet) | ✗ |
+| Student studentId | id_, studentId() | ✓ |
 | Student name, email, phone [0..1] | name_, email_, phone_ (std::optional) | ✓ |
 | Student remindByEmail | remindByEmail_ | ✓ |
 | Student consent functions, redacted() | same names in Student | ✓ |

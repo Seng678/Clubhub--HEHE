@@ -16,6 +16,7 @@ public:
     Student(std::string id, std::string name, std::string email);
 
     const std::string& id() const noexcept { return id_; }
+    const std::string& studentId() const noexcept { return id_; }
     const std::string& name() const noexcept { return name_; }
     const std::string& email() const noexcept { return email_; }
     const std::optional<std::string>& phone() const noexcept { return phone_; }
