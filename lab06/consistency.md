@@ -21,3 +21,6 @@
 | Event to Registration | Registration::eventId_ | ✓ |
 | Student to Registration | Registration::studentId_ | ✓ |
 | (code only) | Student::remindByEmail_ and consent functions, Event::hasStarted | ✗ |
+## Differences from the site's C++ export
+1. The export uses pointers to connect classes. Our code uses IDs.
+2. The export leaves out Student phone. Our code has it as std::optional.
