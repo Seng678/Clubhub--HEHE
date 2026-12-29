@@ -3,7 +3,7 @@
 // tests/StudentPrivacyTest.cpp
 #include <gtest/gtest.h>
 #include <stdexcept>
-#include "clubhub/Student.h"
+#include "clubhub/student.hpp"
 
 using clubhub::Student;
 
