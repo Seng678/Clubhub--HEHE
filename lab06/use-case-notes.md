@@ -32,3 +32,4 @@ Student, Organiser, Club Leader and Administrator are the four roles in "As a ..
 - US-08 (stopped when an event is full) is part of "Register for event".
 - US-14 (check-in without a network) is a quality of "Check in a student", not a separate goal.
 - US-15 (View attendance, Should) is not drawn yet. Add a use case for the Organiser if you want it.
+- 
