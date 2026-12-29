@@ -25,11 +25,11 @@ Student, Organiser, Club Leader and Administrator are the four roles in "As a ..
 | Cancel registration | Student | US-09 |
 | Send reminder | Student, Email Service | US-10 |
 | Check in a student | Organiser | US-13, US-14 |
+| View attendance | Organiser | US-15 |
 | View monthly report | Administrator | US-17 |
 
 ## Not modelled
 - US-04, US-05, US-12 and US-16 (all Won't) rely on requirements withdrawn after the teacher interview.
 - US-08 (stopped when an event is full) is part of "Register for event".
 - US-14 (check-in without a network) is a quality of "Check in a student", not a separate goal.
-- US-15 (View attendance, Should) is not drawn yet. Add a use case for the Organiser if you want it.
 - 
