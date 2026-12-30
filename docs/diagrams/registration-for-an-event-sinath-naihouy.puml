@@ -1,0 +1,40 @@
+@startuml
+title Registration for an event (Sinath Naihouy)
+actor "Student" as E1
+participant "CLI" as E2
+participant "RegistrationService" as E3
+participant "EventRepository" as E4
+participant "RegistrationRepository" as E5
+E1 -> E2 : register E001
+activate E2
+E2 -> E3 : registerStudent('e20250001', 'E001', now)
+activate E3
+E3 -> E4 : findByld(e20250001)
+activate E4
+E4 --> E3 : Event
+deactivate E4
+E3 -> E5 : findActive('e20250001, 'E001')
+activate E5
+E5 --> E3 : exit registration or none
+deactivate E5
+E3 -> E5 : countActive('E001')
+activate E5
+E5 --> E3 : count
+deactivate E5
+alt [already registered]
+  E3 --> E2 : throw RegistrationError
+  E2 --> E1 : 'You are already registered'
+else [event is full]
+  E3 --> E2 : throw RegistrationError
+  E2 --> E1 : 'Sorry, this event is full'
+else [else]
+  E3 -> E5 : save(registration)
+  activate E5
+  E5 --> E3 : saved
+  deactivate E5
+  E3 --> E2 : Registration
+  deactivate E3
+  E2 --> E1 : Registration confirmed
+  deactivate E2
+end
+@enduml
