@@ -12,6 +12,7 @@ add_library(clubhub_core
     src/ConsoleOutput.cpp
     src/club.cpp
     src/registration.cpp
+    src/registration_service.cpp
 )
 target_include_directories(clubhub_core PUBLIC include)
 if(MSVC)
